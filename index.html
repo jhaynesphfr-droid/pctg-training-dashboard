@@ -186,39 +186,39 @@
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 12, 2026",
+  "updatedThrough": "December 13, 2026",
   "practical": {
-    "title": "Out the Window: Window Rescue, Ladder Handoff, and the Space Heater Search",
+    "title": "Three Out, One Still Inside: Multi-Victim Search and Removal at a Two-Story House Fire",
     "duration": "20–45 minutes",
-    "objective": "Crews complete a primary search of a single-story Florida home, remove a trapped occupant through a first-floor window to a ladder team, and identify the space heater hazard, tied to the December 11, 2026 Cleveland window rescue (critical occupant, one firefighter minor injury) and the December 11, 2026 Jackson space heater fire (one rescued, two burn patients).",
+    "objective": "Crews run a primary search of a two-story home with fire on both floors, remove two simulated occupants in sequence, and keep an exact victim count and PAR, tied to the December 12, 2026 Los Angeles Sylmar house fire (three occupants pulled, one dead at the scene, two critical) and the December 12, 2026 Semmes, Alabama rescue of a bedbound occupant found by voice on an alarm-company dispatch.",
     "nfpa": "NFPA 1001 · NFPA 1500",
     "equipment": [
+      "Two rescue manikins",
       "Thermal imaging camera",
-      "Ground ladder",
-      "Rescue manikin",
       "Hand line",
-      "Space heater prop and clearance markers",
+      "Ground ladder",
       "Radios",
-      "Stopwatch"
+      "Stopwatch",
+      "Victim-count board"
     ],
     "steps": [
-      "Officer briefs both incidents: the December 11, 2026 Cleveland window rescue, where crews located a man inside a house fire and removed him through a first-floor window in critical condition and one firefighter sustained minor injuries, and the December 11, 2026 Jackson space heater fire, where one person was rescued and two people were taken to a hospital for burns.",
-      "Size-up: crew calls the 360, states occupancy, likely victim location, and the window rescue option before entry.",
-      "Search: crew enters with a TIC and completes an oriented primary search, locating the manikin.",
-      "Window rescue: interior crew moves the manikin to the first-floor window, exterior crew raises and heels the ladder, handoff completed without dropping.",
-      "Hazard: crew identifies the space heater prop, states the clearance problem and utility control steps, and reports the hazard before overhaul.",
-      "Accountability: PAR, occupant handoff report to EMS, and crew injury check before reset."
+      "Officer briefs both incidents: Sylmar (fire on both floors, three occupants pulled, one dead, two critical) and Semmes (alarm-only dispatch, bedbound occupant found by voice).",
+      "Size-up: crew calls the 360, states fire on two floors, likely victim locations by floor, and the search order, and starts the victim-count board before entry.",
+      "Search, floor one: crew enters with a TIC, completes an oriented primary search, locates the first manikin, removes it, and reports location found and condition at the door.",
+      "Search, bedroom: second crew locates the bedbound manikin by voice cue, packages it in place, and carries it out with a two-rescuer carry.",
+      "Count: officer calls a PAR and reconciles the victim-count board against reports: occupants reported, occupants removed, areas cleared by floor.",
+      "Handoff: each removal ends with an EMS handoff report (location found, condition, time out) and a crew injury check before reset."
     ],
-    "safety": "Full PPE and SCBA, two-in at all times, ladder heeled before loading, manikin only, hard stop for any unheeled ladder.",
-    "benchmark": "Search, window removal and ladder handoff, and EMS handoff report completed within the time set by the officer, zero drops, complete PAR.",
+    "safety": "Full PPE and SCBA, two-in at all times, manikins only, a charged line in place before the second-floor search, hard stop if the victim count and the PAR do not reconcile.",
+    "benchmark": "Both manikins located and removed, every removal reported at the door, and the victim count reconciled with a complete PAR, all within the time set by the officer.",
     "relatedSops": [
+      {
+        "number": "600-02",
+        "title": "Response, Placement, And Company Functions"
+      },
       {
         "number": "600-06",
         "title": "Size-Up And On-Scene Radio Reports"
-      },
-      {
-        "number": "600-03",
-        "title": "Safety"
       },
       {
         "number": "600-11",
@@ -227,59 +227,59 @@ const DAILY_DRILLS = {
     ]
   },
   "tabletop": {
-    "title": "Found on a Police Call: Three Critical Patients at a Second-Floor Fire",
+    "title": "Rowhomes and Exposures: Extension, Evacuation, and the Occupant Still Unaccounted For",
     "duration": "15–20 minutes",
-    "scenario": "December 11, 2026, San Francisco: police on a reported assault found a second-floor fire on Central Avenue, firefighters rescued three people from the second floor, four people were injured and three transported in critical condition, and the fire was out by about 6:30 PM. Your crew is first due at a Florida garden apartment fire discovered during a police call with three critical patients and a police investigation under way. You run the first 20 minutes of decisions.",
+    "scenario": "December 12, 2026, about 5:45 PM, Philadelphia, 5000 block of Griscom Street, Frankford: a fire that started upstairs in a three-story rowhome extended to two adjacent rowhomes, an occupant was found dead upstairs inside the fire building, two firefighters sustained minor injuries, ten people were displaced, and control was called at about 6:30 PM. Your crew is first due at a Florida attached-housing fire with fire showing from an upper floor and one occupant unaccounted for. You run the first 20 minutes of decisions.",
     "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1561",
     "injects": [
       {
         "time": "0-5 min",
-        "text": "Police report a second-floor fire and possible victims at a scene that is also a police matter. Who owns what, what is transmitted, and how do crews stay clear of the investigation area while search starts?"
+        "text": "Fire is showing from an upper floor and smoke is pushing from the attached unit next door. What is transmitted on arrival, where does the first line go, and who checks the exposure first?"
       },
       {
         "time": "5-10 min",
-        "text": "Three occupants are removed in critical condition in quick succession. How are patients triaged, handed to EMS, and logged by unit?"
+        "text": "The primary search of the fire unit is negative so far and the unaccounted occupant has not been found. How are the exposure searches ordered, and what is reported so no attached unit is missed or searched twice?"
       },
       {
         "time": "10-15 min",
-        "text": "An officer from the other agency needs a smoke inhalation evaluation and a fourth patient surfaces. What EMS and command resources are requested, and who tracks the total patient count?"
+        "text": "A firefighter reports a minor injury and the fire has extended into a second attached unit. What does the officer do with the injured member, and how are lines and crews re-split between the fire unit and the exposures?"
       },
       {
         "time": "15-20 min",
-        "text": "Review: what did San Francisco crews do in the first minutes, and which of those actions are habit on your crew?"
+        "text": "Review: what did the Philadelphia crews face in the first 45 minutes, and which of those problems are decided in the first five minutes on your crew?"
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "What do you report the moment you remove a critical occupant, and to whom?"
+          "What do you check in an attached exposure before you call it clear, and what do you report, word for word?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "How do you run search, attack, triage, and a parallel police investigation without losing the patient count or the PAR?"
+          "How do you balance the search for one unaccounted occupant against stopping extension into occupied exposures, and when do you call the additional alarm?"
         ]
       }
     ],
     "teachingPoints": [
-      "A fire found on a police call is still a fireground: command, search, and attack are established immediately, with a named police liaison.",
-      "Critical patients are logged at removal and at EMS handoff, by unit.",
-      "Multiple critical patients trigger an early resource call: additional EMS, a triage point, and a single patient-count owner."
+      "Attached housing is one fire in several buildings: the exposure check starts with the first line, not after knockdown.",
+      "Occupant accountability is by unit, with each attached unit searched, reported, and logged, so the unaccounted occupant search and the exposure searches never compete blind.",
+      "A minor injury is still an injury: remove, assess, document, and replace the member, and close with a PAR."
     ],
     "relatedSops": [
       {
-        "number": "600-01",
-        "title": "Incident Command System"
+        "number": "600-02",
+        "title": "Response, Placement, And Company Functions"
       },
       {
-        "number": "600-12",
-        "title": "Rehabilitation"
+        "number": "600-21",
+        "title": "Ventilation Practices"
       },
       {
-        "number": "600-11",
-        "title": "Accountability System"
+        "number": "600-06",
+        "title": "Size-Up And On-Scene Radio Reports"
       }
     ]
   }
@@ -288,6 +288,103 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning’s practical and tabletop entries to this array. */
 const DRILL_LIBRARY = [
+{
+    "date": "December 13, 2026",
+    "updatedThrough": "December 13, 2026",
+    "sort": "2026-12-13-2",
+    "type": "Practical",
+    "topic": "Multi-victim search and removal at a two-story house fire",
+    "title": "Three Out, One Still Inside: Multi-Victim Search and Removal at a Two-Story House Fire",
+    "summary": "Crews run a primary search of a two-story home with fire on both floors, remove two simulated occupants in sequence, and keep an exact victim count and PAR, tied to the December 12, 2026 Los Angeles Sylmar house fire (three occupants pulled, one dead at the scene, two critical) and the December 12, 2026 Semmes, Alabama rescue of a bedbound occupant found by voice on an alarm-company dispatch.",
+    "nfpa": [
+        "NFPA 1001",
+        "NFPA 1500"
+    ],
+    "sops": [
+        "SOP 600-02 — Response, Placement, And Company Functions",
+        "SOP 600-06 — Size-Up And On-Scene Radio Reports",
+        "SOP 600-11 — Accountability System"
+    ],
+    "complete": true,
+    "duration": "20–45 minutes",
+    "equipment": [
+        "Two rescue manikins",
+        "Thermal imaging camera",
+        "Hand line",
+        "Ground ladder",
+        "Radios",
+        "Stopwatch",
+        "Victim-count board"
+    ],
+    "steps": [
+        "Officer briefs both incidents: Sylmar (fire on both floors, three occupants pulled, one dead, two critical) and Semmes (alarm-only dispatch, bedbound occupant found by voice).",
+        "Size-up: crew calls the 360, states fire on two floors, likely victim locations by floor, and the search order, and starts the victim-count board before entry.",
+        "Search, floor one: crew enters with a TIC, completes an oriented primary search, locates the first manikin, removes it, and reports location found and condition at the door.",
+        "Search, bedroom: second crew locates the bedbound manikin by voice cue, packages it in place, and carries it out with a two-rescuer carry.",
+        "Count: officer calls a PAR and reconciles the victim-count board against reports: occupants reported, occupants removed, areas cleared by floor.",
+        "Handoff: each removal ends with an EMS handoff report (location found, condition, time out) and a crew injury check before reset."
+    ],
+    "safety": "Full PPE and SCBA, two-in at all times, manikins only, a charged line in place before the second-floor search, hard stop if the victim count and the PAR do not reconcile.",
+    "benchmark": "Both manikins located and removed, every removal reported at the door, and the victim count reconciled with a complete PAR, all within the time set by the officer."
+},
+{
+    "date": "December 13, 2026",
+    "updatedThrough": "December 13, 2026",
+    "sort": "2026-12-13-1",
+    "type": "Tabletop",
+    "topic": "Rowhome exposures and occupant accountability",
+    "title": "Rowhomes and Exposures: Extension, Evacuation, and the Occupant Still Unaccounted For",
+    "summary": "December 12, 2026, about 5:45 PM, Philadelphia, 5000 block of Griscom Street, Frankford: a fire that started upstairs in a three-story rowhome extended to two adjacent rowhomes, an occupant was found dead upstairs inside the fire building, two firefighters sustained minor injuries, ten people were displaced, and control was called at about 6:30 PM. Your crew is first due at a Florida attached-housing fire with fire showing from an upper floor and one occupant unaccounted for. You run the first 20 minutes of decisions.",
+    "nfpa": [
+        "NFPA 1001",
+        "NFPA 1500",
+        "NFPA 1561"
+    ],
+    "sops": [
+        "SOP 600-02 — Response, Placement, And Company Functions",
+        "SOP 600-21 — Ventilation Practices",
+        "SOP 600-06 — Size-Up And On-Scene Radio Reports"
+    ],
+    "complete": true,
+    "duration": "15–20 minutes",
+    "injects": [
+        {
+            "time": "0-5 min",
+            "text": "Fire is showing from an upper floor and smoke is pushing from the attached unit next door. What is transmitted on arrival, where does the first line go, and who checks the exposure first?"
+        },
+        {
+            "time": "5-10 min",
+            "text": "The primary search of the fire unit is negative so far and the unaccounted occupant has not been found. How are the exposure searches ordered, and what is reported so no attached unit is missed or searched twice?"
+        },
+        {
+            "time": "10-15 min",
+            "text": "A firefighter reports a minor injury and the fire has extended into a second attached unit. What does the officer do with the injured member, and how are lines and crews re-split between the fire unit and the exposures?"
+        },
+        {
+            "time": "15-20 min",
+            "text": "Review: what did the Philadelphia crews face in the first 45 minutes, and which of those problems are decided in the first five minutes on your crew?"
+        }
+    ],
+    "questions": [
+        {
+            "group": "Firefighters",
+            "items": [
+                "What do you check in an attached exposure before you call it clear, and what do you report, word for word?"
+            ]
+        },
+        {
+            "group": "Officers",
+            "items": [
+                "How do you balance the search for one unaccounted occupant against stopping extension into occupied exposures, and when do you call the additional alarm?"
+            ]
+        }
+    ],
+    "teachingPoints": [
+        "Attached housing is one fire in several buildings: the exposure check starts with the first line, not after knockdown.",
+        "Occupant accountability is by unit, with each attached unit searched, reported, and logged, so the unaccounted occupant search and the exposure searches never compete blind.",
+        "A minor injury is still an injury: remove, assess, document, and replace the member, and close with a PAR."
+    ]
+},
 {
     "date": "December 12, 2026",
     "updatedThrough": "December 12, 2026",
@@ -5117,7 +5214,7 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 12, 2026",
+  "updatedThrough": "December 13, 2026",
   "totals": {
     "lodd": {
       "total": 87,
@@ -5129,8 +5226,8 @@ const DASHBOARD_DATA = {
       "sub": "13 FATAL · 27 SERIOUS · 25 MINOR · 5 SEVERITY PENDING"
     },
     "rescue": {
-      "total": 93,
-      "sub": "12 FLORIDA · 81 NATIONAL"
+      "total": 96,
+      "sub": "12 FLORIDA · 84 NATIONAL"
     },
     "mayday": {
       "total": 94,
@@ -5142,6 +5239,66 @@ const DASHBOARD_DATA = {
     }
   },
   "incidents": [
+{
+  "category": "rescue",
+  "state": "CA",
+  "sort": "2026-12-12",
+  "month": 12,
+  "department": "Los Angeles Fire Department (CA)",
+  "date": "December 12, 2026",
+  "outcome": "Firefighters pulled three people from a two-story house fire on West Paddock Street in Sylmar with fire on both floors; one occupant was pronounced dead at the scene and two were transported in critical condition. About 80 firefighters responded and knockdown was in about 40 minutes. Source: LAFD / ABC7 Los Angeles.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-06",
+      "title": "Size-Up And On-Scene Radio Reports"
+    },
+    {
+      "number": "600-03",
+      "title": "Safety"
+    }
+  ]
+},
+{
+  "category": "rescue",
+  "state": "OR",
+  "sort": "2026-12-11",
+  "month": 12,
+  "department": "Portland Fire & Rescue (OR)",
+  "date": "December 11, 2026",
+  "outcome": "Crews rescued an unconscious occupant from a single-story house fire in the Richmond neighborhood during the primary search; a second occupant had escaped with minor to moderate injuries. Both were hospitalized, the rescued occupant in critical condition. Source: Portland Fire & Rescue.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-06",
+      "title": "Size-Up And On-Scene Radio Reports"
+    },
+    {
+      "number": "600-03",
+      "title": "Safety"
+    }
+  ]
+},
+{
+  "category": "rescue",
+  "state": "AL",
+  "sort": "2026-12-12",
+  "month": 12,
+  "department": "Semmes Fire Rescue (AL)",
+  "date": "December 12, 2026",
+  "outcome": "On an alarm-company dispatch to Campfire Drive, crews heard a bedbound occupant calling for help, forced entry, found her in a burning bedroom, carried her out, and she was taken to a hospital. Source: Semmes Fire Rescue.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-02",
+      "title": "Response, Placement, And Company Functions"
+    },
+    {
+      "number": "600-03",
+      "title": "Safety"
+    }
+  ]
+},
 {
   "category": "rescue",
   "state": "MS",
@@ -12898,55 +13055,43 @@ const DASHBOARD_DATA = {
     }
   ],
   "drill": {
-  "title": "Out the Window: Window Rescue, Ladder Handoff, and the Space Heater Search",
-  "intro": "Crews complete a primary search of a single-story Florida home, remove a trapped occupant through a first-floor window to a ladder team, and identify the space heater hazard, tied to the December 11, 2026 Cleveland window rescue (critical occupant, one firefighter minor injury) and the December 11, 2026 Jackson space heater fire (one rescued, two burn patients).",
+  "title": "Three Out, One Still Inside: Multi-Victim Search and Removal at a Two-Story House Fire",
+  "intro": "Crews run a primary search of a two-story home with fire on both floors, remove two simulated occupants in sequence, and keep an exact victim count and PAR, tied to the December 12, 2026 Los Angeles Sylmar house fire (three occupants pulled, one dead at the scene, two critical) and the December 12, 2026 Semmes, Alabama rescue of a bedbound occupant found by voice on an alarm-company dispatch.",
   "steps": [
-    "Officer briefs both incidents: the December 11, 2026 Cleveland window rescue, where crews located a man inside a house fire and removed him through a first-floor window in critical condition and one firefighter sustained minor injuries, and the December 11, 2026 Jackson space heater fire, where one person was rescued and two people were taken to a hospital for burns.",
-    "Size-up: crew calls the 360, states occupancy, likely victim location, and the window rescue option before entry.",
-    "Search: crew enters with a TIC and completes an oriented primary search, locating the manikin.",
-    "Window rescue: interior crew moves the manikin to the first-floor window, exterior crew raises and heels the ladder, handoff completed without dropping.",
-    "Hazard: crew identifies the space heater prop, states the clearance problem and utility control steps, and reports the hazard before overhaul.",
-    "Accountability: PAR, occupant handoff report to EMS, and crew injury check before reset."
+    "Officer briefs both incidents: Sylmar (fire on both floors, three occupants pulled, one dead, two critical) and Semmes (alarm-only dispatch, bedbound occupant found by voice).",
+    "Size-up: crew calls the 360, states fire on two floors, likely victim locations by floor, and the search order, and starts the victim-count board before entry.",
+    "Search, floor one: crew enters with a TIC, completes an oriented primary search, locates the first manikin, removes it, and reports location found and condition at the door.",
+    "Search, bedroom: second crew locates the bedbound manikin by voice cue, packages it in place, and carries it out with a two-rescuer carry.",
+    "Count: officer calls a PAR and reconciles the victim-count board against reports: occupants reported, occupants removed, areas cleared by floor.",
+    "Handoff: each removal ends with an EMS handoff report (location found, condition, time out) and a crew injury check before reset."
   ],
   "nfpa": "NFPA 1001 · NFPA 1500",
   "relatedSops": [
+    "SOP 600-02 — Response, Placement, And Company Functions",
     "SOP 600-06 — Size-Up And On-Scene Radio Reports",
-    "SOP 600-03 — Safety",
     "SOP 600-11 — Accountability System"
   ]
 },
   "daily": [
-    {
-      "tag": "RESCUE",
-      "department": "Jackson Fire Department (MS)",
-      "date": "December 11, 2026",
-      "outcome": "Firefighters rescued one person from inside a house fire on Eastview Street; a second person was already outside, and both were taken to a hospital for burns. The cause was a space heater placed too close to combustible materials. Source: WJTV."
-    },
-    {
-      "tag": "RESCUE",
-      "department": "Cleveland Division of Fire (OH)",
-      "date": "December 11, 2026",
-      "outcome": "Crews located a man inside a house fire on Madison Avenue and rescued him through a first-floor window; the man was in critical condition and one firefighter sustained minor injuries. Source: WOIO."
-    },
-    {
-      "tag": "RESCUE",
-      "department": "Atlanta Fire Rescue (GA)",
-      "date": "December 11, 2026",
-      "outcome": "Firefighters found a person sleeping inside a home on Spink Street NW and rescued the individual; condition unknown. Source: Atlanta News First."
-    },
-    {
-      "tag": "RESCUE",
-      "department": "Framingham Fire Department (MA)",
-      "date": "December 11, 2026",
-      "outcome": "Firefighters rescued an occupant from the second floor of a house fire on Mellen Street; seven people were displaced and no injuries were reported. Source: City of Framingham."
-    },
-    {
-      "tag": "RESCUE",
-      "department": "San Francisco Fire Department (CA)",
-      "date": "December 11, 2026",
-      "outcome": "Firefighters rescued three people from the second floor of a residential building on Central Avenue; four people were injured and three were transported in critical condition. Source: SFFD via KRON."
-    }
-  ]
+  {
+    "tag": "RESCUE",
+    "department": "Los Angeles Fire Department (CA)",
+    "date": "December 12, 2026",
+    "outcome": "Firefighters pulled three people from a two-story house fire on West Paddock Street in Sylmar with fire on both floors; one occupant was pronounced dead at the scene and two were transported in critical condition. About 80 firefighters responded and knockdown was in about 40 minutes. Source: LAFD / ABC7 Los Angeles."
+  },
+  {
+    "tag": "RESCUE",
+    "department": "Portland Fire & Rescue (OR)",
+    "date": "December 11, 2026",
+    "outcome": "Crews rescued an unconscious occupant from a single-story house fire in the Richmond neighborhood during the primary search; a second occupant had escaped with minor to moderate injuries. Both were hospitalized, the rescued occupant in critical condition. Source: Portland Fire & Rescue."
+  },
+  {
+    "tag": "RESCUE",
+    "department": "Semmes Fire Rescue (AL)",
+    "date": "December 12, 2026",
+    "outcome": "On an alarm-company dispatch to Campfire Drive, crews heard a bedbound occupant calling for help, forced entry, found her in a burning bedroom, carried her out, and she was taken to a hospital. Source: Semmes Fire Rescue."
+  }
+]
 };
 
 
