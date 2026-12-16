@@ -146,7 +146,7 @@
       <article class="chart-card"><h3>LODDs by month</h3><p>Death count through <span class="updated-through-label"></span>; reports with approximate dates are placed in the reported month.</p><div class="chart-wrap"><canvas id="loddChart" role="img" aria-label="Bar chart of LODD records by month"></canvas></div></article>
       <article class="chart-card"><h3>Apparatus crashes by severity</h3><p>Fatal, serious-injury, and minor or other events through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="severityChart" role="img" aria-label="Bar chart of apparatus crashes by severity"></canvas></div></article>
       <article class="chart-card"><h3>Structure-fire rescues by month</h3><p>Linked structure-fire rescue incidents in this briefing dataset through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="rescueChart" role="img" aria-label="Bar chart of structure-fire rescue incidents by month"></canvas></div></article>
-      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>94 firefighter maydays total—88 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
+      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>95 firefighter maydays total—89 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
       <article class="chart-card"><h3>Florida / national split</h3><p>Florida and national totals from the linked 2026 records through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="splitChart" role="img" aria-label="Grouped bar chart comparing Florida and national incident counts"></canvas></div><div class="legend"><span class="key"><i class="swatch"></i>Florida</span><span class="key"><i class="swatch national"></i>Outside Florida</span></div></article>
     </div>
   </section>
@@ -186,102 +186,99 @@
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 15, 2026",
+  "updatedThrough": "December 16, 2026",
   "practical": {
-    "title": "Search, Find, Out: Unconscious Victim Removal From a Single-Story Florida Home",
+    "title": "Decon Every Time: Gross Decon, Gear Handling, and the Shower-Within-the-Hour Habit",
     "duration": "20–45 minutes",
-    "objective": "Crews run an aggressive primary search in a single-story slab-on-grade Florida home, locate an unconscious occupant, remove the occupant quickly, and start lifesaving care with a paramedic handoff, tied to the Portland Fire & Rescue (OR) December 12, 2026 rescue, where one occupant escaped with minor to moderate injuries and firefighters found a second occupant unconscious inside during primary search, removed that occupant, and began lifesaving care.",
-    "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1700",
+    "objective": "Crews run a complete post-fire gross decon corridor on a Florida single-story residential scenario, tied to the Miami Valley Fire District (OH) December 13, 2026 occupational cancer line-of-duty death.",
+    "nfpa": "NFPA 1500 · NFPA 1851 · NFPA 1581",
     "equipment": [
-      "Rescue manikin",
-      "Thermal imaging camera",
-      "Hand line",
-      "Search rope if used by the department",
-      "Radios",
-      "EMS bag and monitor trainer",
-      "Stopwatch",
-      "PAR board"
+      "Gross decon kit (soap, water, brushes)",
+      "Decon wipes",
+      "Gear bags",
+      "Corridor cones and buckets",
+      "Spare hoods and gloves",
+      "Stopwatch"
     ],
     "steps": [
-      "Officer briefs the Portland incident.",
-      "Size-up and rear-check evolution: first crew reports conditions, checks the rear, and accounts for the escaping occupant before committing to search.",
-      "Search evolution: crew searches on a TIC with a hand line for protection, calls out rooms cleared, and locates the manikin.",
-      "Removal evolution: crew removes the manikin by the shortest safe route, protecting the airway, with a second crew meeting them at the door.",
-      "Care evolution: crew starts lifesaving care at the door, gives a concise handoff (location found, condition, time out), and assigns a member to continue care in transport.",
-      "Accountability evolution: secondary search report, PAR, and a reset brief on what slowed the search."
+      "Brief the incident and the not-optional rule: gross decon happens after every fire, every time.",
+      "Set the corridor: lay out the gross decon corridor with cones, buckets, soap, water, and brushes at the edge of the work area.",
+      "Wash each member with soap, water, and brush, then wipe exposed skin with decon wipes.",
+      "Bag gear at the corridor and swap hoods and gloves; no contaminated gear in the cab.",
+      "Shower-within-the-hour brief and exposure log: every member showers within the hour and the exposure is logged.",
+      "Mutual aid step: when an outside agency has no decon, bring our kit from the truck and set it up."
     ],
-    "safety": "Full PPE and SCBA, two-in at all times, manikin only, hand line in place before search, hard stop if the PAR does not reconcile or the exit route is lost.",
-    "benchmark": "Unconscious occupant located in primary search, removed, lifesaving care started, and handoff completed, all within the time set by the officer, with a complete PAR.",
+    "safety": "Full PPE until decon is complete, no eating or drinking in the corridor, hard stop if any step is skipped.",
+    "benchmark": "Full corridor set, every member deconned, gear bagged, exposure logged, zero skipped steps, within the officer's time.",
     "relatedSops": [
       {
-        "number": "600-06",
-        "title": "Size-Up And On-Scene Radio Reports"
-      },
-      {
-        "number": "600-03",
-        "title": "Safety"
+        "number": "600-39",
+        "title": "Post Fire Gross Decontamination"
       },
       {
         "number": "600-04",
         "title": "Protective Clothing Requirement And Scba Use"
+      },
+      {
+        "number": "600-03",
+        "title": "Safety"
       }
     ]
   },
   "tabletop": {
-    "title": "Still Hospitalized on Day Two: Firefighter Injury Follow-Through",
+    "title": "Six Unaccounted For: Occupant Accountability and the Search-to-Recovery Decision at a Fatal House Fire",
     "duration": "15–20 minutes",
-    "scenario": "Las Cruces Fire Department (NM) December 12, 2026 house fire where a firefighter was injured, transported, and as of December 14 remained hospitalized in stable condition with a resident also hospitalized, and Deep Creek Volunteer Fire Department (MD) December 13, 2026 sauna fire where one firefighter was injured and transported with condition not stated; the crew runs the decisions from the first hour through day two after a member is still hospitalized, in a Florida single-story residential context with no basement scenarios.",
+    "scenario": "Acton Fire Department (ME), December 15, 2026, about 1:29 AM, 232 Flat Ground Road: heavy fire on arrival, about 10 mutual aid communities, six people believed inside unaccounted for, and by Tuesday afternoon the State Fire Marshal confirmed all six found dead, cause undetermined; the crew runs the same decisions at a Florida single-story slab-on-grade home.",
     "nfpa": "NFPA 1500 · NFPA 1561",
     "injects": [
       {
         "time": "0-5 min",
-        "text": "A member is injured and transported; who notifies whom, in what order, and who documents times, assignment, and PPE?"
+        "text": "First transmissions and the accountability list: heavy fire on arrival, six people believed inside and unaccounted for; who starts the occupant accountability list, and what must the first radio reports contain?"
       },
       {
         "time": "5-10 min",
-        "text": "The member is admitted overnight; who owns family liaison, peer support, station coverage, and the injury investigation file?"
+        "text": "Family liaison and information control: family and neighbors are gathering and asking who is inside; who is assigned as family liaison, what is released, and what is held back?"
       },
       {
         "time": "10-15 min",
-        "text": "Day two, the member is still hospitalized in stable condition and a resident was also hospitalized; what is updated, what is NOT shared publicly, and what gear and apparatus checks are completed before the crew returns to full duty?"
+        "text": "The search-to-recovery shift: the search effort and conditions point to recovery; who decides and announces the shift, how is the scene preserved, and when are investigators notified?"
       },
       {
         "time": "15-20 min",
-        "text": "Review what Las Cruces stated publicly by day two (injured, transported, still hospitalized, stable, cause under investigation, no extent disclosed) and which limits apply."
+        "text": "Review what Acton officials stated by day one (heavy fire on arrival, about 10 mutual aid communities, six believed inside, all six confirmed dead by the State Fire Marshal, cause undetermined) and which limits apply to our statements."
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "What do you preserve and report in the first five minutes after a member is hurt, and what do you keep off social media?"
+          "How do you report rooms searched, rooms not searchable, and possible victim locations so command can build an accurate accountability picture?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "Who owns notifications, family support, coverage, documentation, and the injury investigation, and how do you keep an injury extent from being stated before an official source states it?"
+          "How do you decide and announce the search-to-recovery shift, preserve the scene for investigators, and keep names, ages, and cause out of public statements?"
         ]
       }
     ],
     "teachingPoints": [
-      "Notifications, documentation, and gear preservation start in the first hour, not on day two.",
-      "Family liaison and peer support are assigned early and stay assigned.",
-      "Public updates stay limited to what an official source states: injured, transported, hospitalized, stable, with no extent or cause added.",
-      "The investigation file, PPE, and crew fitness are closed out before the incident is treated as finished."
+      "Accountability starts in the first five minutes as a command function.",
+      "The search-to-recovery shift is a deliberate, announced decision.",
+      "Public statements stay limited to what an official source states."
     ],
     "relatedSops": [
       {
-        "number": "600-34",
-        "title": "Serious Illness/Injury/Line Of Duty Death"
-      },
-      {
-        "number": "600-12",
-        "title": "Rehabilitation"
+        "number": "600-01",
+        "title": "Incident Command System"
       },
       {
         "number": "600-03",
         "title": "Safety"
+      },
+      {
+        "number": "600-40",
+        "title": "Post-Incident Analysis (Pia)"
       }
     ]
   }
@@ -290,6 +287,102 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning’s practical and tabletop entries to this array. */
 const DRILL_LIBRARY = [
+{
+    "date": "December 16, 2026",
+    "updatedThrough": "December 16, 2026",
+    "sort": "2026-12-16-2",
+    "type": "Practical",
+    "topic": "Gross decon and cancer prevention",
+    "title": "Decon Every Time: Gross Decon, Gear Handling, and the Shower-Within-the-Hour Habit",
+    "summary": "Crews run a complete post-fire gross decon corridor on a Florida single-story residential scenario, tied to the Miami Valley Fire District (OH) December 13, 2026 occupational cancer line-of-duty death.",
+    "nfpa": [
+        "NFPA 1500",
+        "NFPA 1851",
+        "NFPA 1581"
+    ],
+    "sops": [
+        "SOP 600-39 — Post Fire Gross Decontamination",
+        "SOP 600-04 — Protective Clothing Requirement And Scba Use",
+        "SOP 600-03 — Safety"
+    ],
+    "complete": true,
+    "duration": "20–45 minutes",
+    "equipment": [
+        "Gross decon kit (soap, water, brushes)",
+        "Decon wipes",
+        "Gear bags",
+        "Corridor cones and buckets",
+        "Spare hoods and gloves",
+        "Stopwatch"
+    ],
+    "steps": [
+        "Brief the incident and the not-optional rule: gross decon happens after every fire, every time.",
+        "Set the corridor: lay out the gross decon corridor with cones, buckets, soap, water, and brushes at the edge of the work area.",
+        "Wash each member with soap, water, and brush, then wipe exposed skin with decon wipes.",
+        "Bag gear at the corridor and swap hoods and gloves; no contaminated gear in the cab.",
+        "Shower-within-the-hour brief and exposure log: every member showers within the hour and the exposure is logged.",
+        "Mutual aid step: when an outside agency has no decon, bring our kit from the truck and set it up."
+    ],
+    "safety": "Full PPE until decon is complete, no eating or drinking in the corridor, hard stop if any step is skipped.",
+    "benchmark": "Full corridor set, every member deconned, gear bagged, exposure logged, zero skipped steps, within the officer's time."
+},
+{
+    "date": "December 16, 2026",
+    "updatedThrough": "December 16, 2026",
+    "sort": "2026-12-16-1",
+    "type": "Tabletop",
+    "topic": "Occupant accountability and search-to-recovery decision",
+    "title": "Six Unaccounted For: Occupant Accountability and the Search-to-Recovery Decision at a Fatal House Fire",
+    "summary": "Acton Fire Department (ME), December 15, 2026, about 1:29 AM, 232 Flat Ground Road: heavy fire on arrival, about 10 mutual aid communities, six people believed inside unaccounted for, and by Tuesday afternoon the State Fire Marshal confirmed all six found dead, cause undetermined; the crew runs the same decisions at a Florida single-story slab-on-grade home.",
+    "nfpa": [
+        "NFPA 1500",
+        "NFPA 1561"
+    ],
+    "sops": [
+        "SOP 600-01 — Incident Command System",
+        "SOP 600-03 — Safety",
+        "SOP 600-40 — Post-Incident Analysis (Pia)"
+    ],
+    "complete": true,
+    "duration": "15–20 minutes",
+    "injects": [
+        {
+            "time": "0-5 min",
+            "text": "First transmissions and the accountability list: heavy fire on arrival, six people believed inside and unaccounted for; who starts the occupant accountability list, and what must the first radio reports contain?"
+        },
+        {
+            "time": "5-10 min",
+            "text": "Family liaison and information control: family and neighbors are gathering and asking who is inside; who is assigned as family liaison, what is released, and what is held back?"
+        },
+        {
+            "time": "10-15 min",
+            "text": "The search-to-recovery shift: the search effort and conditions point to recovery; who decides and announces the shift, how is the scene preserved, and when are investigators notified?"
+        },
+        {
+            "time": "15-20 min",
+            "text": "Review what Acton officials stated by day one (heavy fire on arrival, about 10 mutual aid communities, six believed inside, all six confirmed dead by the State Fire Marshal, cause undetermined) and which limits apply to our statements."
+        }
+    ],
+    "questions": [
+        {
+            "group": "Firefighters",
+            "items": [
+                "How do you report rooms searched, rooms not searchable, and possible victim locations so command can build an accurate accountability picture?"
+            ]
+        },
+        {
+            "group": "Officers",
+            "items": [
+                "How do you decide and announce the search-to-recovery shift, preserve the scene for investigators, and keep names, ages, and cause out of public statements?"
+            ]
+        }
+    ],
+    "teachingPoints": [
+        "Accountability starts in the first five minutes as a command function.",
+        "The search-to-recovery shift is a deliberate, announced decision.",
+        "Public statements stay limited to what an official source states."
+    ]
+},
 {
     "date": "December 15, 2026",
     "updatedThrough": "December 15, 2026",
@@ -5414,24 +5507,24 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 15, 2026",
+  "updatedThrough": "December 16, 2026",
   "totals": {
     "lodd": {
-      "total": 88,
-      "sub": "33 INCIDENT-RELATED · 44 MEDICAL · 11 CAUSE PENDING · 7 FLORIDA · 81 NATIONAL",
-      "note": "LODD count check: USFA lists 86 firefighter deaths for 2026, most recent December 3, 2026 (Westbury, NY), while this dashboard counts 88 including the December 13 East Lyme on-duty death not yet USFA-listed; the difference is explained by dashboard-counted deaths not yet USFA-listed and the open backfill audit."
+      "total": 89,
+      "sub": "33 INCIDENT-RELATED · 45 MEDICAL · 11 CAUSE PENDING · 7 FLORIDA · 82 NATIONAL",
+      "note": "LODD count check: USFA lists 86 firefighter deaths for 2026, most recent December 3, 2026 (Westbury, NY), while this dashboard counts 89 including the December 13 East Lyme on-duty death and the December 13 Miami Valley Fire District occupational cancer death, both not yet USFA-listed; the difference is explained by dashboard-counted deaths not yet USFA-listed and the open backfill audit."
     },
     "crash": {
-      "total": 70,
-      "sub": "13 FATAL · 27 SERIOUS · 25 MINOR · 5 SEVERITY PENDING"
+      "total": 71,
+      "sub": "13 FATAL · 27 SERIOUS · 26 MINOR · 5 SEVERITY PENDING"
     },
     "rescue": {
       "total": 98,
       "sub": "12 FLORIDA · 86 NATIONAL"
     },
     "mayday": {
-      "total": 94,
-      "sub": "88 VERIFIED · 6 UNVERIFIED"
+      "total": 95,
+      "sub": "89 VERIFIED · 6 UNVERIFIED"
     },
     "closecall": {
       "total": 28,
@@ -5439,6 +5532,63 @@ const DASHBOARD_DATA = {
     }
   },
   "incidents": [
+{
+  "category": "crash",
+  "severity": "minor",
+  "state": "IN",
+  "sort": "2026-12-15",
+  "month": 12,
+  "department": "Decatur Township Fire Department (IN)",
+  "date": "December 15, 2026",
+  "outcome": "About 3:51 AM, vehicles struck staged apparatus on northbound Interstate 465 near Exit 8 in Indianapolis in icy conditions during the season's first snowfall; low impact, minor apparatus damage, no injuries, and the apparatus helped protect crews. Source: the department via its Facebook post.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-35",
+      "title": "Apparatus Placement / Temporary"
+    },
+    {
+      "number": "600-03",
+      "title": "Safety"
+    }
+  ]
+},
+{
+  "category": "lodd",
+  "state": "OH",
+  "sort": "2026-12-13",
+  "month": 12,
+  "department": "Miami Valley Fire District (OH)",
+  "date": "December 13, 2026",
+  "outcome": "A firefighter/paramedic died after a long fight with occupational cancer; the district announced the line-of-duty death on December 15, 2026; not yet USFA-listed. Source: the district via WHIO / Dayton Daily News.",
+  "cause": "medical",
+  "sops": [
+    {
+      "number": "600-34",
+      "title": "Serious Illness/Injury/Line Of Duty Death"
+    }
+  ]
+},
+{
+  "category": "mayday",
+  "state": "IN",
+  "sort": "2026-12-13",
+  "month": 12,
+  "department": "North Vernon Fire Department / Scipio-Geneva Fire Rescue (IN)",
+  "date": "December 13, 2026",
+  "outcome": "At a house fire on Hoosier Street in North Vernon, a firefighter fell through the floor into the basement during suppression and overhaul, landed on his feet, a mayday was declared, the firefighter escaped using a ladder, was checked by medics, and had no injuries. Late surfacing December 15. Source: Scipio-Geneva Fire Rescue via White River Broadcasting.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-28",
+      "title": "Mayday Operations Worksheet"
+    },
+    {
+      "number": "600-13",
+      "title": "Rapid Intervention Crew (Ric)"
+    }
+  ]
+},
 {
   "category": "lodd",
   "state": "CT",
@@ -13315,29 +13465,41 @@ const DASHBOARD_DATA = {
     }
   ],
   "drill": {
-  "title": "Search, Find, Out: Unconscious Victim Removal From a Single-Story Florida Home",
-  "intro": "Crews run an aggressive primary search in a single-story slab-on-grade Florida home, locate an unconscious occupant, remove the occupant quickly, and start lifesaving care with a paramedic handoff, tied to the Portland Fire & Rescue (OR) December 12, 2026 rescue, where one occupant escaped with minor to moderate injuries and firefighters found a second occupant unconscious inside during primary search, removed that occupant, and began lifesaving care.",
+  "title": "Decon Every Time: Gross Decon, Gear Handling, and the Shower-Within-the-Hour Habit",
+  "intro": "Crews run a complete post-fire gross decon corridor on a Florida single-story residential scenario, tied to the Miami Valley Fire District (OH) December 13, 2026 occupational cancer line-of-duty death.",
   "steps": [
-    "Officer briefs the Portland incident.",
-    "Size-up and rear-check evolution: first crew reports conditions, checks the rear, and accounts for the escaping occupant before committing to search.",
-    "Search evolution: crew searches on a TIC with a hand line for protection, calls out rooms cleared, and locates the manikin.",
-    "Removal evolution: crew removes the manikin by the shortest safe route, protecting the airway, with a second crew meeting them at the door.",
-    "Care evolution: crew starts lifesaving care at the door, gives a concise handoff (location found, condition, time out), and assigns a member to continue care in transport.",
-    "Accountability evolution: secondary search report, PAR, and a reset brief on what slowed the search."
+    "Brief the incident and the not-optional rule: gross decon happens after every fire, every time.",
+    "Set the corridor: lay out the gross decon corridor with cones, buckets, soap, water, and brushes at the edge of the work area.",
+    "Wash each member with soap, water, and brush, then wipe exposed skin with decon wipes.",
+    "Bag gear at the corridor and swap hoods and gloves; no contaminated gear in the cab.",
+    "Shower-within-the-hour brief and exposure log: every member showers within the hour and the exposure is logged.",
+    "Mutual aid step: when an outside agency has no decon, bring our kit from the truck and set it up."
   ],
-  "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1700",
+  "nfpa": "NFPA 1500 · NFPA 1851 · NFPA 1581",
   "relatedSops": [
-    "SOP 600-06 — Size-Up And On-Scene Radio Reports",
-    "SOP 600-03 — Safety",
-    "SOP 600-04 — Protective Clothing Requirement And Scba Use"
+    "SOP 600-39 — Post Fire Gross Decontamination",
+    "SOP 600-04 — Protective Clothing Requirement And Scba Use",
+    "SOP 600-03 — Safety"
   ]
 },
   "daily": [
   {
-    "tag": "RESCUE",
-    "department": "Portland Fire & Rescue (OR)",
-    "date": "December 12, 2026",
-    "outcome": "About 5:00 AM, firefighters responded to a house fire in the 4800 block of Southeast Grant Street in the Richmond neighborhood; one occupant escaped with minor to moderate injuries, firefighters found a second occupant unconscious inside during primary search, removed that occupant and began lifesaving care, both were hospitalized with one in critical condition, and two firefighter-paramedics rode in for advanced care. Late surfacing December 14. Source: Portland Fire & Rescue via Fire Engineering / OregonLive."
+    "tag": "LODD",
+    "department": "Miami Valley Fire District (OH)",
+    "date": "December 13, 2026",
+    "outcome": "A firefighter/paramedic died after a long fight with occupational cancer; the district announced the line-of-duty death on December 15, 2026; not yet USFA-listed. Source: the district via WHIO / Dayton Daily News."
+  },
+  {
+    "tag": "CRASH",
+    "department": "Decatur Township Fire Department (IN)",
+    "date": "December 15, 2026",
+    "outcome": "About 3:51 AM, vehicles struck staged apparatus on northbound Interstate 465 near Exit 8 in Indianapolis in icy conditions during the season's first snowfall; low impact, minor apparatus damage, no injuries, and the apparatus helped protect crews. Source: the department via its Facebook post."
+  },
+  {
+    "tag": "MAYDAY",
+    "department": "North Vernon Fire Department / Scipio-Geneva Fire Rescue (IN)",
+    "date": "December 13, 2026",
+    "outcome": "At a house fire on Hoosier Street in North Vernon, a firefighter fell through the floor into the basement during suppression and overhaul, landed on his feet, a mayday was declared, the firefighter escaped using a ladder, was checked by medics, and had no injuries. Late surfacing December 15. Source: Scipio-Geneva Fire Rescue via White River Broadcasting."
   }
 ]
 };
