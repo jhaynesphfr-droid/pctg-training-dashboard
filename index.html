@@ -146,7 +146,7 @@
       <article class="chart-card"><h3>LODDs by month</h3><p>Death count through <span class="updated-through-label"></span>; reports with approximate dates are placed in the reported month.</p><div class="chart-wrap"><canvas id="loddChart" role="img" aria-label="Bar chart of LODD records by month"></canvas></div></article>
       <article class="chart-card"><h3>Apparatus crashes by severity</h3><p>Fatal, serious-injury, and minor or other events through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="severityChart" role="img" aria-label="Bar chart of apparatus crashes by severity"></canvas></div></article>
       <article class="chart-card"><h3>Structure-fire rescues by month</h3><p>Linked structure-fire rescue incidents in this briefing dataset through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="rescueChart" role="img" aria-label="Bar chart of structure-fire rescue incidents by month"></canvas></div></article>
-      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>95 firefighter maydays total—89 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
+      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>96 firefighter maydays total—90 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
       <article class="chart-card"><h3>Florida / national split</h3><p>Florida and national totals from the linked 2026 records through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="splitChart" role="img" aria-label="Grouped bar chart comparing Florida and national incident counts"></canvas></div><div class="legend"><span class="key"><i class="swatch"></i>Florida</span><span class="key"><i class="swatch national"></i>Outside Florida</span></div></article>
     </div>
   </section>
@@ -186,38 +186,37 @@
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 16, 2026",
+  "updatedThrough": "December 17, 2026",
   "practical": {
-    "title": "Decon Every Time: Gross Decon, Gear Handling, and the Shower-Within-the-Hour Habit",
+    "title": "Pressure Problem: When the Water Supply Will Not Keep Up",
     "duration": "20–45 minutes",
-    "objective": "Crews run a complete post-fire gross decon corridor on a Florida single-story residential scenario, tied to the Miami Valley Fire District (OH) December 13, 2026 occupational cancer line-of-duty death.",
-    "nfpa": "NFPA 1500 · NFPA 1851 · NFPA 1581",
+    "objective": "Crews establish a hydrant supply, flow an attack line, recognize falling intake pressure, diagnose the cause, and restore uninterrupted flow with a second supply source, tied to the Oklahoma City Fire Department (OK) December 16, 2026 apartment rescue, where the battalion chief cited water pressure among the challenges.",
+    "nfpa": "NFPA 1001 · NFPA 1410 · NFPA 1500",
     "equipment": [
-      "Gross decon kit (soap, water, brushes)",
-      "Decon wipes",
-      "Gear bags",
-      "Corridor cones and buckets",
-      "Spare hoods and gloves",
-      "Stopwatch"
+      "Engine",
+      "Hydrant",
+      "Large-diameter supply hose",
+      "Attack line",
+      "Intake and discharge pressure gauges",
+      "Turbo draft and hard suction",
+      "Cones and a spotter",
+      "Stopwatch",
+      "Radios"
     ],
     "steps": [
-      "Brief the incident and the not-optional rule: gross decon happens after every fire, every time.",
-      "Set the corridor: lay out the gross decon corridor with cones, buckets, soap, water, and brushes at the edge of the work area.",
-      "Wash each member with soap, water, and brush, then wipe exposed skin with decon wipes.",
-      "Bag gear at the corridor and swap hoods and gloves; no contaminated gear in the cab.",
-      "Shower-within-the-hour brief and exposure log: every member showers within the hour and the exposure is logged.",
-      "Mutual aid step: when an outside agency has no decon, bring our kit from the truck and set it up."
+      "Brief the Oklahoma City incident and the water pressure problem the battalion chief reported.",
+      "Supply evolution: driver connects to the hydrant and charges the supply line while the crew stretches the attack line.",
+      "Flow evolution: crew flows the attack line and the driver calls out intake and residual pressures on the radio.",
+      "Pressure-drop evolution: the officer introduces a simulated supply problem; the crew diagnoses it out loud before touching anything.",
+      "Recovery evolution: crew establishes a second supply source (second hydrant, relay, or draft) and restores full flow without shutting down the attack line.",
+      "Reset evolution: pressures and estimated flow are logged, hose is repacked, and the crew briefs what the first sign of trouble was."
     ],
-    "safety": "Full PPE until decon is complete, no eating or drinking in the corridor, hard stop if any step is skipped.",
-    "benchmark": "Full corridor set, every member deconned, gear bagged, exposure logged, zero skipped steps, within the officer's time.",
+    "safety": "Spotter for any member working near the street, wheels chocked, pressure relieved before any coupling is broken, hard stop on a burst length or a lost water supply with a crew committed in the scenario.",
+    "benchmark": "Attack flow established, pressure problem diagnosed and announced, and full flow restored from a second source within the time set by the officer, with no interruption to the attack line.",
     "relatedSops": [
       {
-        "number": "600-39",
-        "title": "Post Fire Gross Decontamination"
-      },
-      {
-        "number": "600-04",
-        "title": "Protective Clothing Requirement And Scba Use"
+        "number": "600-18",
+        "title": "Sprinkler, Standpipe And Pump Operations"
       },
       {
         "number": "600-03",
@@ -226,52 +225,48 @@ const DAILY_DRILLS = {
     ]
   },
   "tabletop": {
-    "title": "Six Unaccounted For: Occupant Accountability and the Search-to-Recovery Decision at a Fatal House Fire",
+    "title": "Fire in Our Own Bay: An Apparatus Burning in Quarters",
     "duration": "15–20 minutes",
-    "scenario": "Acton Fire Department (ME), December 15, 2026, about 1:29 AM, 232 Flat Ground Road: heavy fire on arrival, about 10 mutual aid communities, six people believed inside unaccounted for, and by Tuesday afternoon the State Fire Marshal confirmed all six found dead, cause undetermined; the crew runs the same decisions at a Florida single-story slab-on-grade home.",
+    "scenario": "Cherokee County Fire & Emergency Services (GA), December 16, 2026, about 1:30 AM: Engine 21 and Battalion 2 returned to Fire Station 21 from a house fire in the Waleska area and found smoke in the apparatus bay and alarms sounding; Truck 21, the ladder truck parked inside, was on fire. The crew evacuated the building, notified dispatch, and extinguished the fire; preliminary findings point to the engine compartment beneath the cab, the truck was heavily damaged and placed out of service, a reserve apparatus covers its duties, and no one was injured. Your crew returns from a call and finds the same thing in your bay. You run the first 20 minutes.",
     "nfpa": "NFPA 1500 · NFPA 1561",
     "injects": [
       {
         "time": "0-5 min",
-        "text": "First transmissions and the accountability list: heavy fire on arrival, six people believed inside and unaccounted for; who starts the occupant accountability list, and what must the first radio reports contain?"
+        "text": "smoke in the bay, alarms sounding, one apparatus burning. Who evacuates, who accounts for everyone, and who notifies dispatch and the chief officers?"
       },
       {
         "time": "5-10 min",
-        "text": "Family liaison and information control: family and neighbors are gathering and asking who is inside; who is assigned as family liaison, what is released, and what is held back?"
+        "text": "attack decision: fight it from inside, pull the apparatus out, or go defensive, and what exposures drive that call?"
       },
       {
         "time": "10-15 min",
-        "text": "The search-to-recovery shift: the search effort and conditions point to recovery; who decides and announces the shift, how is the scene preserved, and when are investigators notified?"
+        "text": "the fire is out. What is preserved for investigators, what notifications go out, and how is coverage maintained with the truck out of service?"
       },
       {
         "time": "15-20 min",
-        "text": "Review what Acton officials stated by day one (heavy fire on arrival, about 10 mutual aid communities, six believed inside, all six confirmed dead by the State Fire Marshal, cause undetermined) and which limits apply to our statements."
+        "text": "review what Cherokee County stated by day one and which of those limits apply on your department."
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "How do you report rooms searched, rooms not searchable, and possible victim locations so command can build an accurate accountability picture?"
+          "what do you check in the bay on every return to quarters, and what are the first three actions when the fire is your own truck?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "How do you decide and announce the search-to-recovery shift, preserve the scene for investigators, and keep names, ages, and cause out of public statements?"
+          "who owns evacuation and accountability, the attack decision, investigator notification, and the out-of-service and coverage plan, and what is NOT stated publicly before investigators finish?"
         ]
       }
     ],
     "teachingPoints": [
-      "Accountability starts in the first five minutes as a command function.",
-      "The search-to-recovery shift is a deliberate, announced decision.",
-      "Public statements stay limited to what an official source states."
+      "A bay fire is a structure fire in your own station: evacuate, account, notify, then decide.",
+      "Apparatus fires can start in an engine compartment after a run, so post-run bay checks matter.",
+      "Coverage, reserve apparatus, and the out-of-service notification are command decisions made in the first hour, and the scene is preserved for investigators."
     ],
     "relatedSops": [
-      {
-        "number": "600-01",
-        "title": "Incident Command System"
-      },
       {
         "number": "600-03",
         "title": "Safety"
@@ -287,6 +282,103 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning’s practical and tabletop entries to this array. */
 const DRILL_LIBRARY = [
+{
+    "date": "December 17, 2026",
+    "updatedThrough": "December 17, 2026",
+    "sort": "2026-12-17-2",
+    "type": "Practical",
+    "topic": "Pump operations and water supply",
+    "title": "Pressure Problem: When the Water Supply Will Not Keep Up",
+    "summary": "Crews establish a hydrant supply, flow an attack line, recognize falling intake pressure, diagnose the cause, and restore uninterrupted flow with a second supply source, tied to the Oklahoma City Fire Department (OK) December 16, 2026 apartment rescue, where the battalion chief cited water pressure among the challenges.",
+    "nfpa": [
+        "NFPA 1001",
+        "NFPA 1410",
+        "NFPA 1500"
+    ],
+    "sops": [
+        "SOP 600-18 — Sprinkler, Standpipe And Pump Operations",
+        "SOP 600-03 — Safety"
+    ],
+    "complete": true,
+    "duration": "20–45 minutes",
+    "equipment": [
+        "Engine",
+        "Hydrant",
+        "Large-diameter supply hose",
+        "Attack line",
+        "Intake and discharge pressure gauges",
+        "Turbo draft and hard suction",
+        "Cones and a spotter",
+        "Stopwatch",
+        "Radios"
+    ],
+    "steps": [
+        "Brief the Oklahoma City incident and the water pressure problem the battalion chief reported.",
+        "Supply evolution: driver connects to the hydrant and charges the supply line while the crew stretches the attack line.",
+        "Flow evolution: crew flows the attack line and the driver calls out intake and residual pressures on the radio.",
+        "Pressure-drop evolution: the officer introduces a simulated supply problem; the crew diagnoses it out loud before touching anything.",
+        "Recovery evolution: crew establishes a second supply source (second hydrant, relay, or draft) and restores full flow without shutting down the attack line.",
+        "Reset evolution: pressures and estimated flow are logged, hose is repacked, and the crew briefs what the first sign of trouble was."
+    ],
+    "safety": "Spotter for any member working near the street, wheels chocked, pressure relieved before any coupling is broken, hard stop on a burst length or a lost water supply with a crew committed in the scenario.",
+    "benchmark": "Attack flow established, pressure problem diagnosed and announced, and full flow restored from a second source within the time set by the officer, with no interruption to the attack line."
+},
+{
+    "date": "December 17, 2026",
+    "updatedThrough": "December 17, 2026",
+    "sort": "2026-12-17-1",
+    "type": "Tabletop",
+    "topic": "Apparatus fire in quarters and coverage",
+    "title": "Fire in Our Own Bay: An Apparatus Burning in Quarters",
+    "summary": "Cherokee County Fire & Emergency Services (GA), December 16, 2026, about 1:30 AM: Engine 21 and Battalion 2 returned to Fire Station 21 from a house fire in the Waleska area and found smoke in the apparatus bay and alarms sounding; Truck 21, the ladder truck parked inside, was on fire. The crew evacuated the building, notified dispatch, and extinguished the fire; preliminary findings point to the engine compartment beneath the cab, the truck was heavily damaged and placed out of service, a reserve apparatus covers its duties, and no one was injured. Your crew returns from a call and finds the same thing in your bay. You run the first 20 minutes.",
+    "nfpa": [
+        "NFPA 1500",
+        "NFPA 1561"
+    ],
+    "sops": [
+        "SOP 600-03 — Safety",
+        "SOP 600-40 — Post-Incident Analysis (Pia)"
+    ],
+    "complete": true,
+    "duration": "15–20 minutes",
+    "injects": [
+        {
+            "time": "0-5 min",
+            "text": "smoke in the bay, alarms sounding, one apparatus burning. Who evacuates, who accounts for everyone, and who notifies dispatch and the chief officers?"
+        },
+        {
+            "time": "5-10 min",
+            "text": "attack decision: fight it from inside, pull the apparatus out, or go defensive, and what exposures drive that call?"
+        },
+        {
+            "time": "10-15 min",
+            "text": "the fire is out. What is preserved for investigators, what notifications go out, and how is coverage maintained with the truck out of service?"
+        },
+        {
+            "time": "15-20 min",
+            "text": "review what Cherokee County stated by day one and which of those limits apply on your department."
+        }
+    ],
+    "questions": [
+        {
+            "group": "Firefighters",
+            "items": [
+                "what do you check in the bay on every return to quarters, and what are the first three actions when the fire is your own truck?"
+            ]
+        },
+        {
+            "group": "Officers",
+            "items": [
+                "who owns evacuation and accountability, the attack decision, investigator notification, and the out-of-service and coverage plan, and what is NOT stated publicly before investigators finish?"
+            ]
+        }
+    ],
+    "teachingPoints": [
+        "A bay fire is a structure fire in your own station: evacuate, account, notify, then decide.",
+        "Apparatus fires can start in an engine compartment after a run, so post-run bay checks matter.",
+        "Coverage, reserve apparatus, and the out-of-service notification are command decisions made in the first hour, and the scene is preserved for investigators."
+    ]
+},
 {
     "date": "December 16, 2026",
     "updatedThrough": "December 16, 2026",
@@ -5507,7 +5599,7 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 16, 2026",
+  "updatedThrough": "December 17, 2026",
   "totals": {
     "lodd": {
       "total": 89,
@@ -5515,16 +5607,16 @@ const DASHBOARD_DATA = {
       "note": "LODD count check: USFA lists 86 firefighter deaths for 2026, most recent December 3, 2026 (Westbury, NY), while this dashboard counts 89 including the December 13 East Lyme on-duty death and the December 13 Miami Valley Fire District occupational cancer death, both not yet USFA-listed; the difference is explained by dashboard-counted deaths not yet USFA-listed and the open backfill audit."
     },
     "crash": {
-      "total": 71,
-      "sub": "13 FATAL · 27 SERIOUS · 26 MINOR · 5 SEVERITY PENDING"
+      "total": 72,
+      "sub": "13 FATAL · 27 SERIOUS · 27 MINOR · 5 SEVERITY PENDING"
     },
     "rescue": {
-      "total": 98,
-      "sub": "12 FLORIDA · 86 NATIONAL"
+      "total": 99,
+      "sub": "12 FLORIDA · 87 NATIONAL"
     },
     "mayday": {
-      "total": 95,
-      "sub": "89 VERIFIED · 6 UNVERIFIED"
+      "total": 96,
+      "sub": "90 VERIFIED · 6 UNVERIFIED"
     },
     "closecall": {
       "total": 28,
@@ -5532,6 +5624,67 @@ const DASHBOARD_DATA = {
     }
   },
   "incidents": [
+{
+  "category": "rescue",
+  "state": "OK",
+  "sort": "2026-12-16",
+  "month": 12,
+  "department": "Oklahoma City Fire Department (OK)",
+  "date": "December 16, 2026",
+  "outcome": "Evening, Pointe at 23rd apartments, North Meridian Avenue: firefighters rescued a woman from a second-story window and a man from the front of the building and saved a dog; three people were hospitalized, 10 units were affected, the roof collapsed, and no firefighters were injured. Source: battalion chief via News 9 / FOX 25.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-06",
+      "title": "Size-Up And On-Scene Radio Reports"
+    },
+    {
+      "number": "600-03",
+      "title": "Safety"
+    }
+  ]
+},
+{
+  "category": "crash",
+  "severity": "minor",
+  "state": "KY",
+  "sort": "2026-12-15",
+  "month": 12,
+  "department": "Danville Fire Department (KY)",
+  "date": "December 15, 2026",
+  "outcome": "About 11:14 AM, Hustonville Road at the South Danville Bypass: a pumper responding with lights and siren to a separate ambulance crash, traveling in the opposing lanes because of backed-up traffic, collided with a pickup turning left into a shopping center; significant apparatus damage, the three firefighters aboard were uninjured, and one pickup occupant was taken to a hospital for evaluation. Source: the department via Firehouse / Lexington Herald-Leader.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-35",
+      "title": "Apparatus Placement / Temporary"
+    },
+    {
+      "number": "600-03",
+      "title": "Safety"
+    }
+  ]
+},
+{
+  "category": "mayday",
+  "state": "MD",
+  "sort": "2026-12-16",
+  "month": 12,
+  "department": "Howard County Department of Fire and Rescue Services (MD)",
+  "date": "December 16, 2026",
+  "outcome": "About 5:45 AM, 8300 block of Haven Hill Court, Laurel: at a two-alarm house fire, a firefighter fell through the first floor into the basement, a mayday was called, and the firefighter was quickly located and uninjured; the fire was out in about an hour and five residents were displaced. Source: Howard County DFRS via WBAL-TV.",
+  "verification": "verified",
+  "sops": [
+    {
+      "number": "600-28",
+      "title": "Mayday Operations Worksheet"
+    },
+    {
+      "number": "600-13",
+      "title": "Rapid Intervention Crew (Ric)"
+    }
+  ]
+},
 {
   "category": "crash",
   "severity": "minor",
@@ -13465,41 +13618,40 @@ const DASHBOARD_DATA = {
     }
   ],
   "drill": {
-  "title": "Decon Every Time: Gross Decon, Gear Handling, and the Shower-Within-the-Hour Habit",
-  "intro": "Crews run a complete post-fire gross decon corridor on a Florida single-story residential scenario, tied to the Miami Valley Fire District (OH) December 13, 2026 occupational cancer line-of-duty death.",
+  "title": "Pressure Problem: When the Water Supply Will Not Keep Up",
+  "intro": "Crews establish a hydrant supply, flow an attack line, recognize falling intake pressure, diagnose the cause, and restore uninterrupted flow with a second supply source, tied to the Oklahoma City Fire Department (OK) December 16, 2026 apartment rescue, where the battalion chief cited water pressure among the challenges.",
   "steps": [
-    "Brief the incident and the not-optional rule: gross decon happens after every fire, every time.",
-    "Set the corridor: lay out the gross decon corridor with cones, buckets, soap, water, and brushes at the edge of the work area.",
-    "Wash each member with soap, water, and brush, then wipe exposed skin with decon wipes.",
-    "Bag gear at the corridor and swap hoods and gloves; no contaminated gear in the cab.",
-    "Shower-within-the-hour brief and exposure log: every member showers within the hour and the exposure is logged.",
-    "Mutual aid step: when an outside agency has no decon, bring our kit from the truck and set it up."
+    "Brief the Oklahoma City incident and the water pressure problem the battalion chief reported.",
+    "Supply evolution: driver connects to the hydrant and charges the supply line while the crew stretches the attack line.",
+    "Flow evolution: crew flows the attack line and the driver calls out intake and residual pressures on the radio.",
+    "Pressure-drop evolution: the officer introduces a simulated supply problem; the crew diagnoses it out loud before touching anything.",
+    "Recovery evolution: crew establishes a second supply source (second hydrant, relay, or draft) and restores full flow without shutting down the attack line.",
+    "Reset evolution: pressures and estimated flow are logged, hose is repacked, and the crew briefs what the first sign of trouble was."
   ],
-  "nfpa": "NFPA 1500 · NFPA 1851 · NFPA 1581",
+  "nfpa": "NFPA 1001 · NFPA 1410 · NFPA 1500",
   "relatedSops": [
-    "SOP 600-39 — Post Fire Gross Decontamination",
-    "SOP 600-04 — Protective Clothing Requirement And Scba Use",
+    "SOP 600-18 — Sprinkler, Standpipe And Pump Operations",
     "SOP 600-03 — Safety"
   ]
 },
   "daily": [
   {
-    "tag": "LODD",
-    "department": "Miami Valley Fire District (OH)",
-    "date": "December 13, 2026",
-    "outcome": "A firefighter/paramedic died after a long fight with occupational cancer; the district announced the line-of-duty death on December 15, 2026; not yet USFA-listed. Source: the district via WHIO / Dayton Daily News."
+    "tag": "RESCUE",
+    "department": "Oklahoma City Fire Department (OK)",
+    "date": "December 16, 2026",
+    "outcome": "Evening, Pointe at 23rd apartments, North Meridian Avenue: firefighters rescued a woman from a second-story window and a man from the front of the building and saved a dog; three people were hospitalized, 10 units were affected, the roof collapsed, and no firefighters were injured. Source: battalion chief via News 9 / FOX 25."
   },
   {
     "tag": "CRASH",
-    "department": "Decatur Township Fire Department (IN)",
+    "department": "Danville Fire Department (KY)",
     "date": "December 15, 2026",
-    "outcome": "About 3:51 AM, vehicles struck staged apparatus on northbound Interstate 465 near Exit 8 in Indianapolis in icy conditions during the season's first snowfall; low impact, minor apparatus damage, no injuries, and the apparatus helped protect crews. Source: the department via its Facebook post."
+    "outcome": "About 11:14 AM, Hustonville Road at the South Danville Bypass: a pumper responding with lights and siren to a separate ambulance crash, traveling in the opposing lanes because of backed-up traffic, collided with a pickup turning left into a shopping center; significant apparatus damage, the three firefighters aboard were uninjured, and one pickup occupant was taken to a hospital for evaluation. Source: the department via Firehouse / Lexington Herald-Leader."
   },
   {
     "tag": "MAYDAY",
-    "department": "North Vernon Fire Department / Scipio-Geneva Fire Rescue (IN)",
-    "date": "December 13, 2026",
-    "outcome": "At a house fire on Hoosier Street in North Vernon, a firefighter fell through the floor into the basement during suppression and overhaul, landed on his feet, a mayday was declared, the firefighter escaped using a ladder, was checked by medics, and had no injuries. Late surfacing December 15. Source: Scipio-Geneva Fire Rescue via White River Broadcasting."
+    "department": "Howard County Department of Fire and Rescue Services (MD)",
+    "date": "December 16, 2026",
+    "outcome": "About 5:45 AM, 8300 block of Haven Hill Court, Laurel: at a two-alarm house fire, a firefighter fell through the first floor into the basement, a mayday was called, and the firefighter was quickly located and uninjured; the fire was out in about an hour and five residents were displaced. Source: Howard County DFRS via WBAL-TV."
   }
 ]
 };
