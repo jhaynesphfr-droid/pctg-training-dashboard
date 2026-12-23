@@ -146,7 +146,7 @@
       <article class="chart-card"><h3>LODDs by month</h3><p>Death count through <span class="updated-through-label"></span>; reports with approximate dates are placed in the reported month.</p><div class="chart-wrap"><canvas id="loddChart" role="img" aria-label="Bar chart of LODD records by month"></canvas></div></article>
       <article class="chart-card"><h3>Apparatus crashes by severity</h3><p>Fatal, serious-injury, and minor or other events through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="severityChart" role="img" aria-label="Bar chart of apparatus crashes by severity"></canvas></div></article>
       <article class="chart-card"><h3>Structure-fire rescues by month</h3><p>Linked structure-fire rescue incidents in this briefing dataset through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="rescueChart" role="img" aria-label="Bar chart of structure-fire rescue incidents by month"></canvas></div></article>
-      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>96 firefighter maydays total—90 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
+      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>98 firefighter maydays total—92 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
       <article class="chart-card"><h3>Florida / national split</h3><p>Florida and national totals from the linked 2026 records through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="splitChart" role="img" aria-label="Grouped bar chart comparing Florida and national incident counts"></canvas></div><div class="legend"><span class="key"><i class="swatch"></i>Florida</span><span class="key"><i class="swatch national"></i>Outside Florida</span></div></article>
     </div>
   </section>
@@ -186,86 +186,85 @@
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 22, 2026",
+  "updatedThrough": "December 23, 2026",
   "practical": {
-    "title": "Search Again: Second Primary Search and Victim Removal in a One-Story Home",
-    "duration": "20–45 minutes",
-    "objective": "Crews complete a primary search, report a negative first pass, then run a second TIC-led primary search and remove a victim, tied to the Guthrie Fire Department (OK) December 20, 2026 incident, where a first search reported no one found and a victim was removed 49 seconds later from a one-story home and transported.",
-    "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1700",
+    "title": "Intersection Discipline and Rollover Prevention for Apparatus Operators",
+    "duration": "20-45 minutes",
+    "objective": "Operators clear intersections under control, manage slick and winter road conditions, and prevent rollovers, tied to the December 21-22, 2026 Providence, Clark County, El Paso, and FDNY apparatus crashes.",
+    "nfpa": "NFPA 1451 · NFPA 1500 · NFPA 1002",
     "equipment": [
       "Engine",
-      "Full PPE and SCBA",
-      "TIC",
-      "Search rope",
-      "Hoseline",
+      "Cones for an intersection course",
       "Radios",
-      "Manikin",
+      "Spotter",
+      "Seatbelt check",
       "Stopwatch"
     ],
     "steps": [
-      "Officer briefs the Guthrie incident: first search reported no one found, victim removed 49 seconds later from a one-story home and transported.",
-      "First pass: crews complete a primary search and transmit a radio report of a negative first pass.",
-      "Second search: crews run a second primary search with a TIC lead in the opposite direction, checking closets, beds, and under windows by touch.",
-      "Victim located: the crew locates the manikin, packages the victim, and removes the victim to the door with an EMS handoff.",
-      "PAR and clear reports: crews complete a PAR and report rooms clear by room, naming each room searched.",
-      "Reset and repeat: crews reset and repeat the evolution against the clock."
+      "Officer briefs the four crashes and the common threads: intersections, yielding traffic, slick roads, and speed for conditions.",
+      "Seatbelt and cab check, then a slow-speed cone course with a full stop at each marked intersection.",
+      "Right-seat officer calls cross traffic and clearances at every intersection while the operator verbalizes hazards.",
+      "Slick-road segment: increased following distance, gentle braking and steering inputs, and a no-go discussion for conditions beyond the apparatus.",
+      "Backing evolution with a dedicated spotter and a hard stop on lost visual contact.",
+      "Reset and repeat with a different operator."
     ],
-    "safety": "Two-in two-out in place; hoseline in place; TIC check at the door before entry; hard stop on deteriorating conditions, lost contact, or low air; no room is called clear unless it was physically searched.",
-    "benchmark": "Second search completed, victim located and removed, and PAR reported inside the time set by the officer.",
+    "safety": "Closed course only, no emergency driving on public roads for this drill, spotter in a safe position, stop the evolution for any pedestrian or vehicle incursion.",
+    "benchmark": "Every operator completes the course with a full stop at each intersection, seatbelts on, spotter used for all backing, and no cones struck.",
     "relatedSops": [
       "SOP 600-02 - Response, Placement, And Company Functions",
-      "SOP 600-06 - Size-Up And On-Scene Radio Reports",
-      "SOP 600-04 - Protective Clothing Requirement And Scba Use"
+      "SOP 600-03 - Safety"
     ]
   },
   "tabletop": {
-    "title": "Yield Means Yield: Intersection Crash With a Transit Bus",
-    "duration": "15–20 minutes",
-    "scenario": "Providence Fire Department (RI), December 21, 2026: a transit bus turning left failed to yield to Engine 7, 10 people were transported with minor injuries including 2 firefighters, and Engine 7 was placed out of service and towed. Run the same crash with your engine as the apparatus that is hit.",
-    "nfpa": "NFPA 1451 · NFPA 1500 · NFPA 1561",
+    "title": "Two Maydays in One Morning: FAST Deployment and a Collapse Self-Rescue",
+    "duration": "15-20 minutes",
+    "scenario": "Crews discuss the December 22, 2026 FDNY Brooklyn mayday at a seven-story apartment fire, resolved with the FAST truck put to work and all members accounted for, and the December 22, 2026 Phoenix mayday where part of a vacant house collapsed during defensive operations and briefly trapped a firefighter who self-extricated unhurt.",
+    "nfpa": "NFPA 1500 · NFPA 1407 · NFPA 1561",
     "injects": [
       {
-        "time": "0-5 min",
-        "text": "Your engine is struck by a transit bus turning left across your path. Transmit the report for your own crew using the 3 Ws (Who you are, What happened / what you need, Where you are), establish command, and state your first assignments."
+        "time": "3 min",
+        "text": "A mayday is transmitted with a partial 3 Ws report (Who you are, What happened or what you need, Where you are)."
       },
       {
-        "time": "5-10 min",
-        "text": "10 people need transport with minor injuries, including 2 of your firefighters. Work triage, transport assignments, and coverage for your first-due area with your apparatus out of service."
+        "time": "7 min",
+        "text": "The FAST truck reports it is committed and a second crew must be assigned."
       },
       {
-        "time": "10-15 min",
-        "text": "Police are on scene and media are arriving. Work documentation, scene preservation, witness information, and what is said publicly in the first hour."
+        "time": "11 min",
+        "text": "A PAR is called and one crew is slow to answer."
       },
       {
-        "time": "15-20 min",
-        "text": "Review the Providence facts: the bus failed to yield, 10 were transported with minor injuries including 2 firefighters, and Engine 7 was out of service and towed. Compare your decisions against those facts."
+        "time": "15 min",
+        "text": "Command must decide whether operations continue, change, or go defensive after a collapse."
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "What are your first-minute actions after your own apparatus is hit, before you leave the cab?",
-          "How do seatbelts and accountability change the injury picture and the first reports after a crash?"
+          "What goes in your 3 Ws mayday report?",
+          "When do you activate your PASS and emergency button?",
+          "What self-rescue actions do you take if briefly trapped by debris?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "How do you establish command when your own crew is part of the incident?",
-          "Who owns injury notification, the apparatus out-of-service decision, coverage, and the investigation handoff?"
+          "How do you clear the air and acknowledge the mayday?",
+          "When do you commit the FAST or RIC and replace it?",
+          "What has to happen before normal operations resume after a PAR?"
         ]
       }
     ],
     "teachingPoints": [
-      "Treat your own crash as an incident inside the incident: command, accountability, and triage start immediately.",
-      "Minor injuries still get transported and documented the same day.",
-      "Out-of-service apparatus is a coverage problem solved in the first 10 minutes."
+      "A mayday gets emergency traffic and a clear 3 Ws report.",
+      "The FAST or RIC is replaced as soon as it is committed.",
+      "A collapse changes the risk profile even when the firefighter walks out.",
+      "No operation resumes until every member is accounted for."
     ],
     "relatedSops": [
-      "SOP 600-03 - Safety",
-      "SOP 600-01 - Incident Command System",
-      "SOP 600-34 - Serious Illness/Injury/Line Of Duty Death"
+      "SOP 600-28 - Mayday Operations",
+      "SOP 600-13 - Rapid Intervention Crew (Ric)"
     ]
   }
 };
@@ -273,6 +272,106 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning’s practical and tabletop entries to this array. */
 const DRILL_LIBRARY = [
+{
+    "date": "December 23, 2026",
+    "updatedThrough": "December 23, 2026",
+    "sort": "2026-12-23-2",
+    "type": "Practical",
+    "topic": "Intersection discipline and rollover prevention",
+    "title": "Intersection Discipline and Rollover Prevention for Apparatus Operators",
+    "summary": "Operators clear intersections under control, manage slick and winter road conditions, and prevent rollovers, tied to the December 21-22, 2026 Providence, Clark County, El Paso, and FDNY apparatus crashes.",
+    "nfpa": [
+        "NFPA 1451",
+        "NFPA 1500",
+        "NFPA 1002"
+    ],
+    "sops": [
+        "SOP 600-02 - Response, Placement, And Company Functions",
+        "SOP 600-03 - Safety"
+    ],
+    "complete": true,
+    "duration": "20-45 minutes",
+    "equipment": [
+        "Engine",
+        "Cones for an intersection course",
+        "Radios",
+        "Spotter",
+        "Seatbelt check",
+        "Stopwatch"
+    ],
+    "steps": [
+        "Officer briefs the four crashes and the common threads: intersections, yielding traffic, slick roads, and speed for conditions.",
+        "Seatbelt and cab check, then a slow-speed cone course with a full stop at each marked intersection.",
+        "Right-seat officer calls cross traffic and clearances at every intersection while the operator verbalizes hazards.",
+        "Slick-road segment: increased following distance, gentle braking and steering inputs, and a no-go discussion for conditions beyond the apparatus.",
+        "Backing evolution with a dedicated spotter and a hard stop on lost visual contact.",
+        "Reset and repeat with a different operator."
+    ],
+    "safety": "Closed course only, no emergency driving on public roads for this drill, spotter in a safe position, stop the evolution for any pedestrian or vehicle incursion.",
+    "benchmark": "Every operator completes the course with a full stop at each intersection, seatbelts on, spotter used for all backing, and no cones struck."
+},
+{
+    "date": "December 23, 2026",
+    "updatedThrough": "December 23, 2026",
+    "sort": "2026-12-23-1",
+    "type": "Tabletop",
+    "topic": "FAST deployment and collapse self-rescue",
+    "title": "Two Maydays in One Morning: FAST Deployment and a Collapse Self-Rescue",
+    "summary": "Crews discuss the December 22, 2026 FDNY Brooklyn mayday at a seven-story apartment fire, resolved with the FAST truck put to work and all members accounted for, and the December 22, 2026 Phoenix mayday where part of a vacant house collapsed during defensive operations and briefly trapped a firefighter who self-extricated unhurt.",
+    "nfpa": [
+        "NFPA 1500",
+        "NFPA 1407",
+        "NFPA 1561"
+    ],
+    "sops": [
+        "SOP 600-28 - Mayday Operations",
+        "SOP 600-13 - Rapid Intervention Crew (Ric)"
+    ],
+    "complete": true,
+    "duration": "15-20 minutes",
+    "injects": [
+        {
+            "time": "3 min",
+            "text": "A mayday is transmitted with a partial 3 Ws report (Who you are, What happened or what you need, Where you are)."
+        },
+        {
+            "time": "7 min",
+            "text": "The FAST truck reports it is committed and a second crew must be assigned."
+        },
+        {
+            "time": "11 min",
+            "text": "A PAR is called and one crew is slow to answer."
+        },
+        {
+            "time": "15 min",
+            "text": "Command must decide whether operations continue, change, or go defensive after a collapse."
+        }
+    ],
+    "questions": [
+        {
+            "group": "Firefighters",
+            "items": [
+                "What goes in your 3 Ws mayday report?",
+                "When do you activate your PASS and emergency button?",
+                "What self-rescue actions do you take if briefly trapped by debris?"
+            ]
+        },
+        {
+            "group": "Officers",
+            "items": [
+                "How do you clear the air and acknowledge the mayday?",
+                "When do you commit the FAST or RIC and replace it?",
+                "What has to happen before normal operations resume after a PAR?"
+            ]
+        }
+    ],
+    "teachingPoints": [
+        "A mayday gets emergency traffic and a clear 3 Ws report.",
+        "The FAST or RIC is replaced as soon as it is committed.",
+        "A collapse changes the risk profile even when the firefighter walks out.",
+        "No operation resumes until every member is accounted for."
+    ]
+},
 {
     "date": "December 22, 2026",
     "updatedThrough": "December 22, 2026",
@@ -6094,24 +6193,24 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 22, 2026",
+  "updatedThrough": "December 23, 2026",
   "totals": {
     "lodd": {
       "total": 89,
       "sub": "33 INCIDENT-RELATED · 45 MEDICAL · 11 CAUSE PENDING · 7 FLORIDA · 82 NATIONAL",
-      "note": "LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 21, 2026, most recent December 13, 2026 (East Lyme, CT); this dashboard counts 89, which is USFA 87 plus the December 13 Miami Valley Fire District occupational cancer death not yet USFA-listed plus one open backfill audit item."
+      "note": "LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 23, 2026, most recent December 13, 2026 (East Lyme, CT); this dashboard counts 89, which is USFA 87 plus the December 13 Miami Valley Fire District occupational cancer death not yet USFA-listed plus one open backfill audit item; no new LODD in the last 48 hours."
     },
     "crash": {
-      "total": 74,
-      "sub": "13 FATAL · 27 SERIOUS · 29 MINOR · 5 SEVERITY PENDING"
+      "total": 78,
+      "sub": "13 FATAL · 27 SERIOUS · 33 MINOR · 5 SEVERITY PENDING"
     },
     "rescue": {
-      "total": 109,
-      "sub": "12 FLORIDA · 97 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 108 IF THAT DUPLICATE IS REMOVED"
+      "total": 111,
+      "sub": "12 FLORIDA · 99 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 110 IF THAT DUPLICATE IS REMOVED"
     },
     "mayday": {
-      "total": 96,
-      "sub": "90 VERIFIED · 6 UNVERIFIED"
+      "total": 98,
+      "sub": "92 VERIFIED · 6 UNVERIFIED"
     },
     "closecall": {
       "total": 28,
@@ -6119,6 +6218,14 @@ const DASHBOARD_DATA = {
     }
   },
   "incidents": [
+{"category": "rescue", "state": "TN", "sort": "2026-12-22", "month": 12, "department": "Nashville Fire Department (TN)", "date": "December 22, 2026", "outcome": "Crews rescued two juveniles from a house fire in Goodlettsville and transported them to a hospital; three other occupants were found deceased.", "verification": "verified", "sops": [{"number": "600-06", "title": "Size-Up And On-Scene Radio Reports"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "rescue", "state": "IL", "sort": "2026-12-22", "month": 12, "department": "Chicago Fire Department (IL)", "date": "December 22, 2026", "outcome": "Firefighters rescued seven residents by ground ladder from an apartment building fire in Rogers Park; no injuries reported.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "crash", "severity": "minor", "state": "TX", "sort": "2026-12-22", "month": 12, "department": "El Paso Fire Department (TX)", "date": "December 22, 2026", "outcome": "A fire truck responding to an emergency collided with a police patrol vehicle at an intersection, pushing it into another vehicle; two people were transported with minor injuries.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}]},
+{"category": "mayday", "state": "NY", "sort": "2026-12-22", "month": 12, "department": "FDNY (NY)", "date": "December 22, 2026", "outcome": "A mayday at an all-hands fire in a seven-story apartment building in Brooklyn was resolved, the FAST truck was put to work, and all members were accounted for.", "verification": "verified", "sops": [{"number": "600-28", "title": "Mayday Operations"}, {"number": "600-13", "title": "Rapid Intervention Crew (Ric)"}]},
+{"category": "mayday", "state": "AZ", "sort": "2026-12-22", "month": 12, "department": "Phoenix Fire Department (AZ)", "date": "December 22, 2026", "outcome": "A mayday was declared after part of a vacant house collapsed and briefly trapped a firefighter during defensive operations; the firefighter self-extricated and was unhurt.", "verification": "verified", "sops": [{"number": "600-28", "title": "Mayday Operations"}, {"number": "600-13", "title": "Rapid Intervention Crew (Ric)"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "crash", "severity": "minor", "state": "RI", "sort": "2026-12-21", "month": 12, "department": "Providence Fire Department (RI)", "date": "December 21, 2026", "outcome": "Engine 7 collided with a transit bus that failed to yield at an intersection; ten people were transported with minor injuries including two firefighters, and the engine was placed out of service.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "crash", "severity": "minor", "state": "WA", "sort": "2026-12-21", "month": 12, "department": "Clark County Fire District 10 (WA)", "date": "December 21, 2026", "outcome": "An engine returning from a crash call slid off a snowy road near Yacolt and rolled onto its side; two firefighters aboard were unhurt and the engine sustained extensive damage.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "crash", "severity": "minor", "state": "NY", "sort": "2026-12-21", "month": 12, "department": "FDNY (NY)", "date": "December 21, 2026", "outcome": "A fire truck collided with a car in the Bronx; one civilian was transported, condition not released.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}]},
 {"category": "rescue", "state": "SC", "sort": "2026-12-21", "month": 12, "department": "Burton Fire District (SC)", "date": "December 21, 2026", "outcome": "An elderly resident was found in a back bedroom and brought out with critical injuries; a second resident sustained minor injuries.", "verification": "verified", "sops": [{"number": "600-06", "title": "Size-Up And On-Scene Radio Reports"}, {"number": "600-03", "title": "Safety"}]},
 {"category": "rescue", "state": "TX", "sort": "2026-12-21", "month": 12, "department": "Houston Fire Department (TX)", "date": "December 21, 2026", "outcome": "Crews rescued 10 residents at the San Jacinto Apartments, at least 6 by ladder; 3 residents were transported and 1 later died, about 24 residents were affected, and the incident went to 2 alarms.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}, {"number": "600-03", "title": "Safety"}]},
 {"category": "crash", "severity": "minor", "state": "RI", "sort": "2026-12-21", "month": 12, "department": "Providence Fire Department (RI)", "date": "December 21, 2026", "outcome": "A transit bus turning left failed to yield to Engine 7; 10 people were transported with minor injuries including 2 firefighters, and Engine 7 was placed out of service and towed.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}, {"number": "600-01", "title": "Incident Command System"}]},
