@@ -186,85 +186,85 @@
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 23, 2026",
+  "updatedThrough": "December 24, 2026",
   "practical": {
-    "title": "Intersection Discipline and Rollover Prevention for Apparatus Operators",
+    "title": "After Knockdown Is Not All Clear: Chemical Exposure, Air Monitoring, and Decon",
     "duration": "20-45 minutes",
-    "objective": "Operators clear intersections under control, manage slick and winter road conditions, and prevent rollovers, tied to the December 21-22, 2026 Providence, Clark County, El Paso, and FDNY apparatus crashes.",
-    "nfpa": "NFPA 1451 · NFPA 1500 · NFPA 1002",
+    "objective": "Crews treat the post-knockdown atmosphere as an unknown hazard, monitor air, rotate, and decon before rehab.",
+    "nfpa": "NFPA 1500 · NFPA 470",
     "equipment": [
-      "Engine",
-      "Cones for an intersection course",
-      "Radios",
-      "Spotter",
-      "Seatbelt check",
-      "Stopwatch"
+      "4-gas meters",
+      "Full PPE/SCBA",
+      "Decon kit",
+      "Rehab supplies"
     ],
     "steps": [
-      "Officer briefs the four crashes and the common threads: intersections, yielding traffic, slick roads, and speed for conditions.",
-      "Seatbelt and cab check, then a slow-speed cone course with a full stop at each marked intersection.",
-      "Right-seat officer calls cross traffic and clearances at every intersection while the operator verbalizes hazards.",
-      "Slick-road segment: increased following distance, gentle braking and steering inputs, and a no-go discussion for conditions beyond the apparatus.",
-      "Backing evolution with a dedicated spotter and a hard stop on lost visual contact.",
-      "Reset and repeat with a different operator."
+      "Size-up and meter bump test.",
+      "Entry on air with meter readings called out.",
+      "Simulated symptom report and immediate exit.",
+      "Gross decon corridor.",
+      "Rehab vitals and documentation.",
+      "Reset and critique."
     ],
-    "safety": "Closed course only, no emergency driving on public roads for this drill, spotter in a safe position, stop the evolution for any pedestrian or vehicle incursion.",
-    "benchmark": "Every operator completes the course with a full stop at each intersection, seatbelts on, spotter used for all backing, and no cones struck.",
+    "safety": "No entry without SCBA and a working meter; stop on any symptom.",
+    "benchmark": "Meter-ready entry team in 3 minutes; decon corridor set in 5 minutes.",
     "relatedSops": [
-      "SOP 600-02 - Response, Placement, And Company Functions",
-      "SOP 600-03 - Safety"
+      "SOP 600-20 — Hazardous Materials Initial Response",
+      "SOP 600-03 — Safety",
+      "SOP 600-12 — Rehabilitation"
     ]
   },
   "tabletop": {
-    "title": "Two Maydays in One Morning: FAST Deployment and a Collapse Self-Rescue",
+    "title": "Fire Through the Walls: Void-Space Fire in a Four-Story Apartment",
     "duration": "15-20 minutes",
-    "scenario": "Crews discuss the December 22, 2026 FDNY Brooklyn mayday at a seven-story apartment fire, resolved with the FAST truck put to work and all members accounted for, and the December 22, 2026 Phoenix mayday where part of a vacant house collapsed during defensive operations and briefly trapped a firefighter who self-extricated unhurt.",
-    "nfpa": "NFPA 1500 · NFPA 1407 · NFPA 1561",
+    "scenario": "Early morning fire in a four-story Florida garden apartment, fire traveling in walls and floors, 25 residents displaced, one firefighter with minor neck burns.",
+    "nfpa": "NFPA 1500",
     "injects": [
       {
-        "time": "3 min",
-        "text": "A mayday is transmitted with a partial 3 Ws report (Who you are, What happened or what you need, Where you are)."
+        "time": "0 min",
+        "text": "First report and primary search."
       },
       {
-        "time": "7 min",
-        "text": "The FAST truck reports it is committed and a second crew must be assigned."
+        "time": "5 min",
+        "text": "Fire found in a wall void two floors up."
       },
       {
-        "time": "11 min",
-        "text": "A PAR is called and one crew is slow to answer."
+        "time": "10 min",
+        "text": "Resident accountability incomplete."
       },
       {
         "time": "15 min",
-        "text": "Command must decide whether operations continue, change, or go defensive after a collapse."
+        "text": "Firefighter burn injury and rehab/transport decision."
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "What goes in your 3 Ws mayday report?",
-          "When do you activate your PASS and emergency button?",
-          "What self-rescue actions do you take if briefly trapped by debris?"
+          "Where do you open up?",
+          "How do you confirm extension?",
+          "When do you pull back to rehab?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "How do you clear the air and acknowledge the mayday?",
-          "When do you commit the FAST or RIC and replace it?",
-          "What has to happen before normal operations resume after a PAR?"
+          "How do you handle evacuation and accountability?",
+          "When do you call the second alarm?",
+          "How do you handle injury notification?"
         ]
       }
     ],
     "teachingPoints": [
-      "A mayday gets emergency traffic and a clear 3 Ws report.",
-      "The FAST or RIC is replaced as soon as it is committed.",
-      "A collapse changes the risk profile even when the firefighter walks out.",
-      "No operation resumes until every member is accounted for."
+      "Void-space extension checks.",
+      "Thermal imaging.",
+      "Accountability.",
+      "Early rehab and injury follow-through."
     ],
     "relatedSops": [
-      "SOP 600-28 - Mayday Operations",
-      "SOP 600-13 - Rapid Intervention Crew (Ric)"
+      "SOP 600-03 — Safety",
+      "SOP 600-06 — Size-Up And On-Scene Radio Reports",
+      "SOP 600-21 — Ventilation Practices"
     ]
   }
 };
@@ -272,6 +272,103 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning’s practical and tabletop entries to this array. */
 const DRILL_LIBRARY = [
+{
+    "date": "December 24, 2026",
+    "updatedThrough": "December 24, 2026",
+    "sort": "2026-12-24-2",
+    "type": "Practical",
+    "topic": "Chemical exposure, air monitoring, and decon",
+    "title": "After Knockdown Is Not All Clear: Chemical Exposure, Air Monitoring, and Decon",
+    "summary": "Crews treat the post-knockdown atmosphere as an unknown hazard, monitor air, rotate, and decon before rehab.",
+    "nfpa": [
+        "NFPA 1500",
+        "NFPA 470"
+    ],
+    "sops": [
+        "SOP 600-20 — Hazardous Materials Initial Response",
+        "SOP 600-03 — Safety",
+        "SOP 600-12 — Rehabilitation"
+    ],
+    "complete": true,
+    "duration": "20-45 minutes",
+    "equipment": [
+        "4-gas meters",
+        "Full PPE/SCBA",
+        "Decon kit",
+        "Rehab supplies"
+    ],
+    "steps": [
+        "Size-up and meter bump test.",
+        "Entry on air with meter readings called out.",
+        "Simulated symptom report and immediate exit.",
+        "Gross decon corridor.",
+        "Rehab vitals and documentation.",
+        "Reset and critique."
+    ],
+    "safety": "No entry without SCBA and a working meter; stop on any symptom.",
+    "benchmark": "Meter-ready entry team in 3 minutes; decon corridor set in 5 minutes."
+},
+{
+    "date": "December 24, 2026",
+    "updatedThrough": "December 24, 2026",
+    "sort": "2026-12-24-1",
+    "type": "Tabletop",
+    "topic": "Void-space fire in a four-story apartment",
+    "title": "Fire Through the Walls: Void-Space Fire in a Four-Story Apartment",
+    "summary": "Early morning fire in a four-story Florida garden apartment, fire traveling in walls and floors, 25 residents displaced, one firefighter with minor neck burns.",
+    "nfpa": [
+        "NFPA 1500"
+    ],
+    "sops": [
+        "SOP 600-03 — Safety",
+        "SOP 600-06 — Size-Up And On-Scene Radio Reports",
+        "SOP 600-21 — Ventilation Practices"
+    ],
+    "complete": true,
+    "duration": "15-20 minutes",
+    "injects": [
+        {
+            "time": "0 min",
+            "text": "First report and primary search."
+        },
+        {
+            "time": "5 min",
+            "text": "Fire found in a wall void two floors up."
+        },
+        {
+            "time": "10 min",
+            "text": "Resident accountability incomplete."
+        },
+        {
+            "time": "15 min",
+            "text": "Firefighter burn injury and rehab/transport decision."
+        }
+    ],
+    "questions": [
+        {
+            "group": "Firefighters",
+            "items": [
+                "Where do you open up?",
+                "How do you confirm extension?",
+                "When do you pull back to rehab?"
+            ]
+        },
+        {
+            "group": "Officers",
+            "items": [
+                "How do you handle evacuation and accountability?",
+                "When do you call the second alarm?",
+                "How do you handle injury notification?"
+            ]
+        }
+    ],
+    "teachingPoints": [
+        "Void-space extension checks.",
+        "Thermal imaging.",
+        "Accountability.",
+        "Early rehab and injury follow-through."
+    ]
+},
 {
     "date": "December 23, 2026",
     "updatedThrough": "December 23, 2026",
@@ -6193,31 +6290,34 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 23, 2026",
+  "updatedThrough": "December 24, 2026",
   "totals": {
     "lodd": {
       "total": 89,
       "sub": "33 INCIDENT-RELATED · 45 MEDICAL · 11 CAUSE PENDING · 7 FLORIDA · 82 NATIONAL",
-      "note": "LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 23, 2026, most recent December 13, 2026 (East Lyme, CT); this dashboard counts 89, which is USFA 87 plus the December 13 Miami Valley Fire District occupational cancer death not yet USFA-listed plus one open backfill audit item; no new LODD in the last 48 hours."
+      "note": "LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 24, 2026, most recent December 13, 2026 (East Lyme, CT); this dashboard counts 89, which is USFA 87 plus the December 13 Miami Valley Fire District occupational cancer death not yet USFA-listed plus one open backfill audit item; no new LODD in the last 48 hours."
     },
     "crash": {
       "total": 78,
       "sub": "13 FATAL · 27 SERIOUS · 33 MINOR · 5 SEVERITY PENDING"
     },
     "rescue": {
-      "total": 111,
-      "sub": "12 FLORIDA · 99 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 110 IF THAT DUPLICATE IS REMOVED"
+      "total": 112,
+      "sub": "12 FLORIDA · 100 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 111 IF THAT DUPLICATE IS REMOVED"
     },
     "mayday": {
       "total": 98,
       "sub": "92 VERIFIED · 6 UNVERIFIED"
     },
     "closecall": {
-      "total": 28,
-      "sub": "6 FLORIDA · 22 NATIONAL"
+      "total": 30,
+      "sub": "6 FLORIDA · 24 NATIONAL"
     }
   },
   "incidents": [
+{"category": "rescue", "state": "IL", "sort": "2026-12-23", "month": 12, "department": "Libertyville Fire Department (IL)", "date": "December 23, 2026", "outcome": "Firefighters located a civilian inside a burning single-story home, removed the civilian and began resuscitation; the civilian was transported and died at the hospital.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}]},
+{"category": "closecall", "state": "CA", "sort": "2026-12-23", "month": 12, "department": "Anaheim Fire & Rescue (CA)", "date": "December 23, 2026", "outcome": "16 firefighters from two departments were hospitalized as a precaution with breathing trouble and skin and eye irritation after knockdown of a small chemical fire in a manufacturing building; the chemical was not identified and the cause is under investigation.", "verification": "verified", "sops": [{"number": "600-20", "title": "Hazardous Materials Initial Response"}, {"number": "600-03", "title": "Safety"}, {"number": "600-12", "title": "Rehabilitation"}]},
+{"category": "closecall", "state": "NJ", "sort": "2026-12-23", "month": 12, "department": "Jersey City Fire Department (NJ)", "date": "December 23, 2026", "outcome": "Fire spread through the walls and floors of a four-story apartment building, displacing 25 residents; one firefighter was hospitalized with non-life-threatening neck burns.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}]},
 {"category": "rescue", "state": "TN", "sort": "2026-12-22", "month": 12, "department": "Nashville Fire Department (TN)", "date": "December 22, 2026", "outcome": "Crews rescued two juveniles from a house fire in Goodlettsville and transported them to a hospital; three other occupants were found deceased.", "verification": "verified", "sops": [{"number": "600-06", "title": "Size-Up And On-Scene Radio Reports"}, {"number": "600-03", "title": "Safety"}]},
 {"category": "rescue", "state": "IL", "sort": "2026-12-22", "month": 12, "department": "Chicago Fire Department (IL)", "date": "December 22, 2026", "outcome": "Firefighters rescued seven residents by ground ladder from an apartment building fire in Rogers Park; no injuries reported.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}, {"number": "600-03", "title": "Safety"}]},
 {"category": "crash", "severity": "minor", "state": "TX", "sort": "2026-12-22", "month": 12, "department": "El Paso Fire Department (TX)", "date": "December 22, 2026", "outcome": "A fire truck responding to an emergency collided with a police patrol vehicle at an intersection, pushing it into another vehicle; two people were transported with minor injuries.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}]},
@@ -14251,12 +14351,23 @@ const DASHBOARD_DATA = {
   ]
 },
   "daily": [
-  {
+{
   "tag": "RESCUE",
-  "department": "Lubbock Fire Rescue (TX)",
-  "date": "December 20, 2026",
-  "outcome": "Crews searched a single-story home on Duke Street with heavy fire at the front, found and removed one civilian who later died at the hospital, and one firefighter suffered burns to one leg; the fire started in the living room and spread to the attic, and the cause is still under investigation.",
-  "url": "https://www.lubbockchronicle.com/p/duke-street-house-fire-north-lubbock-december-20-2026"
+  "department": "Libertyville Fire Department (IL)",
+  "date": "December 23, 2026",
+  "outcome": "Firefighters located a civilian inside a burning single-story home, removed the civilian and began resuscitation; the civilian was transported and died at the hospital."
+},
+{
+  "tag": "CLOSE CALL",
+  "department": "Anaheim Fire & Rescue (CA)",
+  "date": "December 23, 2026",
+  "outcome": "16 firefighters from two departments were hospitalized as a precaution with breathing trouble and skin and eye irritation after knockdown of a small chemical fire in a manufacturing building; the chemical was not identified and the cause is under investigation."
+},
+{
+  "tag": "CLOSE CALL",
+  "department": "Jersey City Fire Department (NJ)",
+  "date": "December 23, 2026",
+  "outcome": "Fire spread through the walls and floors of a four-story apartment building, displacing 25 residents; one firefighter was hospitalized with non-life-threatening neck burns."
 }
 ]
 };
