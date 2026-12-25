@@ -186,85 +186,85 @@
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 24, 2026",
+  "updatedThrough": "December 25, 2026",
   "practical": {
-    "title": "After Knockdown Is Not All Clear: Chemical Exposure, Air Monitoring, and Decon",
+    "title": "Ladders Up, Victims Out: Ground Ladder Window Rescues",
     "duration": "20-45 minutes",
-    "objective": "Crews treat the post-knockdown atmosphere as an unknown hazard, monitor air, rotate, and decon before rehab.",
-    "nfpa": "NFPA 1500 · NFPA 470",
+    "objective": "Crews place ground ladders fast, enter by window, and remove victims from a single-story Florida slab-on-grade home.",
+    "nfpa": "NFPA 1001 \u00b7 NFPA 1500 \u00b7 NFPA 1700",
     "equipment": [
-      "4-gas meters",
-      "Full PPE/SCBA",
-      "Decon kit",
-      "Rehab supplies"
+      "Ground ladders (14 ft, 24 ft, 35 ft)",
+      "Full PPE and SCBA",
+      "Thermal imaging camera",
+      "Victim mannequin",
+      "Hand tools"
     ],
     "steps": [
-      "Size-up and meter bump test.",
-      "Entry on air with meter readings called out.",
-      "Simulated symptom report and immediate exit.",
-      "Gross decon corridor.",
-      "Rehab vitals and documentation.",
-      "Reset and critique."
+      "Size-up: rescue profile, window choice, and ladder assignment on arrival.",
+      "Raise and foot the ladder at the correct angle, tied off or heeled.",
+      "Climb with TIC and a hand tool, clear the window, and sound the floor.",
+      "Enter, locate the victim, and package for a ladder removal.",
+      "Remove the victim down the ladder with a second firefighter assisting at the base.",
+      "Reset, PAR, and critique ladder placement and victim handling."
     ],
-    "safety": "No entry without SCBA and a working meter; stop on any symptom.",
-    "benchmark": "Meter-ready entry team in 3 minutes; decon corridor set in 5 minutes.",
+    "safety": "Heel every ladder, maintain three points of contact, never overload a ladder, and stop on any ladder slip or footing failure.",
+    "benchmark": "Correct ladder raised and set in 90 seconds; first victim out the window and to the ground in 4 minutes.",
     "relatedSops": [
-      "SOP 600-20 — Hazardous Materials Initial Response",
-      "SOP 600-03 — Safety",
-      "SOP 600-12 — Rehabilitation"
+      "SOP 600-02 - Response, Placement, And Company Functions",
+      "SOP 600-06 - Size-Up And On-Scene Radio Reports",
+      "SOP 600-03 - Safety"
     ]
   },
   "tabletop": {
-    "title": "Fire Through the Walls: Void-Space Fire in a Four-Story Apartment",
+    "title": "Second Floor, Soft Floor: Floor Failure at a Two-Story House Fire",
     "duration": "15-20 minutes",
-    "scenario": "Early morning fire in a four-story Florida garden apartment, fire traveling in walls and floors, 25 residents displaced, one firefighter with minor neck burns.",
-    "nfpa": "NFPA 1500",
+    "scenario": "Crews are searching the second floor of a two-story house at night, residents are displaced but accounted for, and a firefighter reports the floor feeling soft near a bedroom door.",
+    "nfpa": "NFPA 1500 \u00b7 NFPA 1561",
     "injects": [
       {
         "time": "0 min",
-        "text": "First report and primary search."
+        "text": "First crew reports heavy smoke on the second floor and a spongy floor near the stairs."
       },
       {
         "time": "5 min",
-        "text": "Fire found in a wall void two floors up."
+        "text": "A firefighter falls through the floor to the floor below and reports arm and chest pain by radio."
       },
       {
         "time": "10 min",
-        "text": "Resident accountability incomplete."
+        "text": "The downed firefighter gives a 3 Ws mayday report (Who you are, What happened and what you need, Where you are) and PASS is sounding."
       },
       {
         "time": "15 min",
-        "text": "Firefighter burn injury and rehab/transport decision."
+        "text": "Fire is now showing from the first-floor ceiling below the search area and accountability is due."
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "Where do you open up?",
-          "How do you confirm extension?",
-          "When do you pull back to rehab?"
+          "How do you sound and read a floor before you trust it?",
+          "What do you do in the first 10 seconds after a floor failure?",
+          "How do you reach and package a member who fell one floor down?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "How do you handle evacuation and accountability?",
-          "When do you call the second alarm?",
-          "How do you handle injury notification?"
+          "When do you pull all crews off the second floor?",
+          "How do you run the mayday, RIC deployment, and PAR at the same time?",
+          "How do you handle injury notification, transport, and documentation?"
         ]
       }
     ],
     "teachingPoints": [
-      "Void-space extension checks.",
-      "Thermal imaging.",
-      "Accountability.",
-      "Early rehab and injury follow-through."
+      "Sound floors early and often, and treat a spongy floor as a stop sign, not a challenge.",
+      "A 3 Ws mayday report plus PASS gets RIC moving to the right floor fast.",
+      "Pulling crews back after a floor failure protects the rescue effort, it does not slow it."
     ],
     "relatedSops": [
-      "SOP 600-03 — Safety",
-      "SOP 600-06 — Size-Up And On-Scene Radio Reports",
-      "SOP 600-21 — Ventilation Practices"
+      "SOP 600-28 - Mayday Operations",
+      "SOP 600-13 - Rapid Intervention Crew (Ric)",
+      "SOP 600-03 - Safety"
     ]
   }
 };
@@ -272,6 +272,105 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning’s practical and tabletop entries to this array. */
 const DRILL_LIBRARY = [
+{
+    "date": "December 25, 2026",
+    "updatedThrough": "December 25, 2026",
+    "sort": "2026-12-25-2",
+    "type": "Practical",
+    "topic": "Ground ladder window rescues",
+    "title": "Ladders Up, Victims Out: Ground Ladder Window Rescues",
+    "summary": "Crews place ground ladders fast, enter by window, and remove victims from a single-story Florida slab-on-grade home.",
+    "nfpa": [
+        "NFPA 1001",
+        "NFPA 1500",
+        "NFPA 1700"
+    ],
+    "sops": [
+        "SOP 600-02 - Response, Placement, And Company Functions",
+        "SOP 600-06 - Size-Up And On-Scene Radio Reports",
+        "SOP 600-03 - Safety"
+    ],
+    "complete": true,
+    "duration": "20-45 minutes",
+    "equipment": [
+        "Ground ladders (14 ft, 24 ft, 35 ft)",
+        "Full PPE and SCBA",
+        "Thermal imaging camera",
+        "Victim mannequin",
+        "Hand tools"
+    ],
+    "steps": [
+        "Size-up: rescue profile, window choice, and ladder assignment on arrival.",
+        "Raise and foot the ladder at the correct angle, tied off or heeled.",
+        "Climb with TIC and a hand tool, clear the window, and sound the floor.",
+        "Enter, locate the victim, and package for a ladder removal.",
+        "Remove the victim down the ladder with a second firefighter assisting at the base.",
+        "Reset, PAR, and critique ladder placement and victim handling."
+    ],
+    "safety": "Heel every ladder, maintain three points of contact, never overload a ladder, and stop on any ladder slip or footing failure.",
+    "benchmark": "Correct ladder raised and set in 90 seconds; first victim out the window and to the ground in 4 minutes."
+},
+{
+    "date": "December 25, 2026",
+    "updatedThrough": "December 25, 2026",
+    "sort": "2026-12-25-1",
+    "type": "Tabletop",
+    "topic": "Floor failure at a two-story house fire",
+    "title": "Second Floor, Soft Floor: Floor Failure at a Two-Story House Fire",
+    "summary": "Crews are searching the second floor of a two-story house at night, residents are displaced but accounted for, and a firefighter reports the floor feeling soft near a bedroom door.",
+    "nfpa": [
+        "NFPA 1500",
+        "NFPA 1561"
+    ],
+    "sops": [
+        "SOP 600-28 - Mayday Operations",
+        "SOP 600-13 - Rapid Intervention Crew (Ric)",
+        "SOP 600-03 - Safety"
+    ],
+    "complete": true,
+    "duration": "15-20 minutes",
+    "injects": [
+        {
+            "time": "0 min",
+            "text": "First crew reports heavy smoke on the second floor and a spongy floor near the stairs."
+        },
+        {
+            "time": "5 min",
+            "text": "A firefighter falls through the floor to the floor below and reports arm and chest pain by radio."
+        },
+        {
+            "time": "10 min",
+            "text": "The downed firefighter gives a 3 Ws mayday report (Who you are, What happened and what you need, Where you are) and PASS is sounding."
+        },
+        {
+            "time": "15 min",
+            "text": "Fire is now showing from the first-floor ceiling below the search area and accountability is due."
+        }
+    ],
+    "questions": [
+        {
+            "group": "Firefighters",
+            "items": [
+                "How do you sound and read a floor before you trust it?",
+                "What do you do in the first 10 seconds after a floor failure?",
+                "How do you reach and package a member who fell one floor down?"
+            ]
+        },
+        {
+            "group": "Officers",
+            "items": [
+                "When do you pull all crews off the second floor?",
+                "How do you run the mayday, RIC deployment, and PAR at the same time?",
+                "How do you handle injury notification, transport, and documentation?"
+            ]
+        }
+    ],
+    "teachingPoints": [
+        "Sound floors early and often, and treat a spongy floor as a stop sign, not a challenge.",
+        "A 3 Ws mayday report plus PASS gets RIC moving to the right floor fast.",
+        "Pulling crews back after a floor failure protects the rescue effort, it does not slow it."
+    ]
+},
 {
     "date": "December 24, 2026",
     "updatedThrough": "December 24, 2026",
@@ -6290,31 +6389,38 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 24, 2026",
+  "updatedThrough": "December 25, 2026",
   "totals": {
     "lodd": {
       "total": 89,
       "sub": "33 INCIDENT-RELATED · 45 MEDICAL · 11 CAUSE PENDING · 7 FLORIDA · 82 NATIONAL",
-      "note": "LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 24, 2026, most recent December 13, 2026 (East Lyme, CT); this dashboard counts 89, which is USFA 87 plus the December 13 Miami Valley Fire District occupational cancer death not yet USFA-listed plus one open backfill audit item; no new LODD in the last 48 hours."
+      "note": "LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 25, 2026, most recent December 13, 2026 (East Lyme, CT); this dashboard counts 89, which is USFA 87 plus the December 13 Miami Valley Fire District occupational cancer death not yet USFA-listed plus one open backfill audit item; no new LODD in the last 48 hours."
     },
     "crash": {
-      "total": 78,
-      "sub": "13 FATAL · 27 SERIOUS · 33 MINOR · 5 SEVERITY PENDING"
+      "total": 79,
+      "sub": "13 FATAL · 27 SERIOUS · 34 MINOR · 5 SEVERITY PENDING"
     },
     "rescue": {
-      "total": 112,
-      "sub": "12 FLORIDA · 100 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 111 IF THAT DUPLICATE IS REMOVED"
+      "total": 117,
+      "sub": "12 FLORIDA · 105 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 116 IF THAT DUPLICATE IS REMOVED"
     },
     "mayday": {
       "total": 98,
       "sub": "92 VERIFIED · 6 UNVERIFIED"
     },
     "closecall": {
-      "total": 30,
-      "sub": "6 FLORIDA · 24 NATIONAL"
+      "total": 31,
+      "sub": "6 FLORIDA · 25 NATIONAL"
     }
   },
   "incidents": [
+{"category": "rescue", "state": "TX", "sort": "2026-12-24", "month": 12, "department": "Forney Fire Department (TX)", "date": "December 24, 2026", "outcome": "Firefighters rescued three children from a single-story house fire; two children died at the hospital and one child remained in intensive care.", "verification": "verified", "sops": [{"number": "600-06", "title": "Size-Up And On-Scene Radio Reports"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "rescue", "state": "WI", "sort": "2026-12-24", "month": 12, "department": "Milwaukee Fire Department (WI)", "date": "December 24, 2026", "outcome": "Firefighters rescued two trapped civilians, one from the front and one from the rear of a house fire, along with their dogs; both civilians were hospitalized for smoke inhalation and were expected to recover.", "verification": "verified", "sops": [{"number": "600-06", "title": "Size-Up And On-Scene Radio Reports"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "rescue", "state": "IL", "sort": "2026-12-24", "month": 12, "department": "Joliet Fire Department (IL)", "date": "December 24, 2026", "outcome": "Firefighters found an unresponsive civilian on the second floor of a house fire on Arden Place, removed the civilian to an ambulance; the civilian died.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}]},
+{"category": "rescue", "state": "IL", "sort": "2026-12-24", "month": 12, "department": "Joliet Fire Department (IL)", "date": "December 24, 2026", "outcome": "Firefighters found an unresponsive civilian at a second house fire on Courtwright Drive, removed and transported the civilian, who died at the hospital; a second occupant was hospitalized with non-life-threatening injuries.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}]},
+{"category": "rescue", "state": "TX", "sort": "2026-12-24", "month": 12, "department": "Lubbock Fire Rescue (TX)", "date": "December 24, 2026", "outcome": "Firefighters made entry through the front door and within seconds located and rescued a civilian from a house fire; the civilian was transported and died at the hospital, and no firefighter injuries were reported.", "verification": "verified", "sops": [{"number": "600-06", "title": "Size-Up And On-Scene Radio Reports"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "crash", "severity": "minor", "state": "FL", "sort": "2026-12-24", "month": 12, "department": "Miami-Dade Fire Rescue (FL)", "date": "December 24, 2026", "outcome": "A rescue truck transporting a patient was involved in a traffic crash near NW 29th Street; the patient was transferred to another truck and one other person was taken to the hospital.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "closecall", "state": "NY", "sort": "2026-12-23", "month": 12, "department": "Levittown Fire Department (NY)", "date": "December 23, 2026", "outcome": "A firefighter fell through the second floor at a house fire and was hospitalized with non-life-threatening arm and chest injuries; three residents were displaced.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}, {"number": "600-34", "title": "Serious Illness/Injury/Line Of Duty Death"}]},
 {"category": "rescue", "state": "IL", "sort": "2026-12-23", "month": 12, "department": "Libertyville Fire Department (IL)", "date": "December 23, 2026", "outcome": "Firefighters located a civilian inside a burning single-story home, removed the civilian and began resuscitation; the civilian was transported and died at the hospital.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}]},
 {"category": "closecall", "state": "CA", "sort": "2026-12-23", "month": 12, "department": "Anaheim Fire & Rescue (CA)", "date": "December 23, 2026", "outcome": "16 firefighters from two departments were hospitalized as a precaution with breathing trouble and skin and eye irritation after knockdown of a small chemical fire in a manufacturing building; the chemical was not identified and the cause is under investigation.", "verification": "verified", "sops": [{"number": "600-20", "title": "Hazardous Materials Initial Response"}, {"number": "600-03", "title": "Safety"}, {"number": "600-12", "title": "Rehabilitation"}]},
 {"category": "closecall", "state": "NJ", "sort": "2026-12-23", "month": 12, "department": "Jersey City Fire Department (NJ)", "date": "December 23, 2026", "outcome": "Fire spread through the walls and floors of a four-story apartment building, displacing 25 residents; one firefighter was hospitalized with non-life-threatening neck burns.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}]},
@@ -14353,21 +14459,45 @@ const DASHBOARD_DATA = {
   "daily": [
 {
   "tag": "RESCUE",
-  "department": "Libertyville Fire Department (IL)",
-  "date": "December 23, 2026",
-  "outcome": "Firefighters located a civilian inside a burning single-story home, removed the civilian and began resuscitation; the civilian was transported and died at the hospital."
+  "department": "Forney Fire Department (TX)",
+  "date": "December 24, 2026",
+  "outcome": "Firefighters rescued three children from a single-story house fire; two children died at the hospital and one child remained in intensive care."
+},
+{
+  "tag": "RESCUE",
+  "department": "Milwaukee Fire Department (WI)",
+  "date": "December 24, 2026",
+  "outcome": "Firefighters rescued two trapped civilians, one from the front and one from the rear of a house fire, along with their dogs; both civilians were hospitalized for smoke inhalation and were expected to recover."
+},
+{
+  "tag": "RESCUE",
+  "department": "Joliet Fire Department (IL)",
+  "date": "December 24, 2026",
+  "outcome": "Firefighters found an unresponsive civilian on the second floor of a house fire on Arden Place, removed the civilian to an ambulance; the civilian died."
+},
+{
+  "tag": "RESCUE",
+  "department": "Joliet Fire Department (IL)",
+  "date": "December 24, 2026",
+  "outcome": "Firefighters found an unresponsive civilian at a second house fire on Courtwright Drive, removed and transported the civilian, who died at the hospital; a second occupant was hospitalized with non-life-threatening injuries."
+},
+{
+  "tag": "RESCUE",
+  "department": "Lubbock Fire Rescue (TX)",
+  "date": "December 24, 2026",
+  "outcome": "Firefighters made entry through the front door and within seconds located and rescued a civilian from a house fire; the civilian was transported and died at the hospital, and no firefighter injuries were reported."
+},
+{
+  "tag": "CRASH",
+  "department": "Miami-Dade Fire Rescue (FL)",
+  "date": "December 24, 2026",
+  "outcome": "A rescue truck transporting a patient was involved in a traffic crash near NW 29th Street; the patient was transferred to another truck and one other person was taken to the hospital."
 },
 {
   "tag": "CLOSE CALL",
-  "department": "Anaheim Fire & Rescue (CA)",
+  "department": "Levittown Fire Department (NY)",
   "date": "December 23, 2026",
-  "outcome": "16 firefighters from two departments were hospitalized as a precaution with breathing trouble and skin and eye irritation after knockdown of a small chemical fire in a manufacturing building; the chemical was not identified and the cause is under investigation."
-},
-{
-  "tag": "CLOSE CALL",
-  "department": "Jersey City Fire Department (NJ)",
-  "date": "December 23, 2026",
-  "outcome": "Fire spread through the walls and floors of a four-story apartment building, displacing 25 residents; one firefighter was hospitalized with non-life-threatening neck burns."
+  "outcome": "A firefighter fell through the second floor at a house fire and was hospitalized with non-life-threatening arm and chest injuries; three residents were displaced."
 }
 ]
 };
