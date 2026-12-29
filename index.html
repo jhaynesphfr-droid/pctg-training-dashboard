@@ -146,7 +146,7 @@
       <article class="chart-card"><h3>LODDs by month</h3><p>Death count through <span class="updated-through-label"></span>; reports with approximate dates are placed in the reported month.</p><div class="chart-wrap"><canvas id="loddChart" role="img" aria-label="Bar chart of LODD records by month"></canvas></div></article>
       <article class="chart-card"><h3>Apparatus crashes by severity</h3><p>Fatal, serious-injury, and minor or other events through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="severityChart" role="img" aria-label="Bar chart of apparatus crashes by severity"></canvas></div></article>
       <article class="chart-card"><h3>Structure-fire rescues by month</h3><p>Linked structure-fire rescue incidents in this briefing dataset through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="rescueChart" role="img" aria-label="Bar chart of structure-fire rescue incidents by month"></canvas></div></article>
-      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>98 firefighter maydays total—92 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
+      <article class="chart-card"><h3>Firefighter maydays by month</h3><p>100 firefighter maydays total—94 verified and 6 unverified—through <span class="updated-through-label"></span>, including the validated Firefighter Mayday Survey monthly snapshots from March–October 2026.</p><div class="chart-wrap"><canvas id="maydayChart" role="img" aria-label="Bar chart of firefighter mayday incidents by month"></canvas></div></article>
       <article class="chart-card"><h3>Florida / national split</h3><p>Florida and national totals from the linked 2026 records through <span class="updated-through-label"></span>.</p><div class="chart-wrap"><canvas id="splitChart" role="img" aria-label="Grouped bar chart comparing Florida and national incident counts"></canvas></div><div class="legend"><span class="key"><i class="swatch"></i>Florida</span><span class="key"><i class="swatch national"></i>Outside Florida</span></div></article>
     </div>
   </section>
@@ -186,87 +186,86 @@
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 28, 2026",
+  "updatedThrough": "December 29, 2026",
   "practical": {
-    "title": "Slow Down, Belt In, Arrive Alive: Apparatus Rollover Prevention on Rural Roads",
+    "title": "Block to Live: Highway Scene Blocking, Apparatus Placement, and Struck-By Prevention",
     "duration": "20-45 minutes",
-    "objective": "Drivers run a controlled response course and prove seatbelt use, speed discipline on curves and soft shoulders, and a full stop-and-assess after any off-road excursion, tied to the Deer Creek, Missouri, December 25, 2026 rollover.",
-    "nfpa": "NFPA 1451 · NFPA 1500 · NFPA 1002",
+    "objective": "Crews set up a protected highway work area with a blocking apparatus, cones, and a spotter, and prove nobody works outside the protected zone, tied to the Chesterfield, Delton, and Utica struck-by incidents of December 25-27, 2026.",
+    "nfpa": "NFPA 1451 · NFPA 1500 · NFPA 1091",
     "equipment": [
       "Engine",
-      "Cone course",
-      "Seatbelt check cards",
+      "Cones or flares",
+      "High-visibility vests",
       "Radios",
       "Stopwatch",
       "Spotter",
-      "Apparatus check sheet"
+      "Traffic incident management kit",
+      "Apparatus placement diagram cards"
     ],
     "steps": [
-      "Brief the Deer Creek incident and the unbelted driver.",
-      "Belt check confirmed out loud before any movement.",
-      "Run the cone curve course with a spotter calling entry speeds.",
-      "Controlled slowdown and stop after a simulated soft-shoulder drop.",
-      "Simulated post-crash mayday using the 3 Ws with PAR, injury report, and apparatus out-of-service notification.",
-      "Swap drivers, repeat, and complete the daily apparatus check."
+      "Officer briefs the three struck-by incidents and the rule that the apparatus is the shield, never the crew.",
+      "Placement: driver positions the engine at a blocking angle upstream of a simulated crash scene, wheels turned away from the work area.",
+      "Work zone: crew lays a cone taper, posts a spotter facing traffic, and marks the protected work area; nobody steps outside it.",
+      "Command vehicle: officer exits on the non-traffic side, vest on, and moves directly into the protected zone.",
+      "Secondary crash: a simulated second vehicle enters the taper, the spotter calls the warning, the crew moves to the protected side, and command transmits a mayday with the 3 Ws if anyone is struck or unaccounted for, followed by a PAR.",
+      "Reset: crews swap roles and repeat, then complete the apparatus and vest check."
     ],
-    "safety": "Closed course only, spotter clear of the path, no timed racing, hard stop on any unbelted rider or defect.",
-    "benchmark": "Course completed with zero cone strikes, every rider belted before movement, and the simulated post-crash mayday and PAR transmitted inside the time set by the officer.",
+    "safety": "Closed lot or closed road segment only, spotter in a high-visibility vest with a radio and an escape path, no member in a live traffic lane, hard stop on any unplanned vehicle entering the drill area.",
+    "benchmark": "Protected work area fully set inside 5 minutes, zero members outside the protected zone during the secondary crash inject, and the simulated mayday and PAR transmitted inside the time set by the officer.",
     "relatedSops": [
+      "SOP 600-35 - Apparatus Placement / Temporary",
       "SOP 600-03 - Safety",
-      "SOP 600-02 - Response, Placement, And Company Functions",
-      "SOP 600-34 - Serious Illness/Injury/Line Of Duty Death"
+      "SOP 600-02 - Response, Placement, And Company Functions"
     ]
   },
   "tabletop": {
-    "title": "Flashover Cutoff: The Second-Floor Rescue You Cannot Reach",
+    "title": "Stairs Down: Firefighter Fall and Mayday at a Condo Fire",
     "duration": "15-20 minutes",
-    "scenario": "McAdory Area Fire District (AL), December 27, 2026: heavy rear fire, five reported inside, four rescued, flashover kept crews from the second floor, and the fifth occupant was found deceased about six hours later after the structure was stabilized.",
+    "scenario": "Naugatuck Fire Department (CT), December 27, 2026: kitchen fire in a five-unit condo building with a reported trapped person; stairs collapsed under a firefighter, who fell about 10 feet into the basement, called a mayday, was helped by two firefighters, and was hospitalized with minor injuries; one resident was hospitalized with smoke inhalation, eight residents were displaced, and the fire rekindled before dawn.",
     "nfpa": "NFPA 1500 · NFPA 1561 · NFPA 1700",
     "injects": [
       {
         "time": "0-5 min",
-        "text": "Four out, one on the second floor, stairwell pushing toward flashover. Who orders the attempt and who can stop it?"
+        "text": "A firefighter reports the stairs feel soft during the search. Who pulls the crew, who stays, and what is transmitted?"
       },
       {
         "time": "5-10 min",
-        "text": "Flashover cuts off the second floor, command goes defensive, PAR and strategy change announced."
+        "text": "Stairs collapse, the firefighter falls to the basement and calls a mayday using the 3 Ws (Who you are, What happened / what you need, Where you are); command confirms, deploys the RIC, and starts a PAR."
       },
       {
         "time": "10-15 min",
-        "text": "Fire out but structure unstable. Shoring, heavy rescue, utilities, and a new risk assessment before any search resumes."
+        "text": "The firefighter is out with minor injuries and the resident is located. Handle the injured firefighter, the resident, and accountability without losing the fire."
       },
       {
         "time": "15-20 min",
-        "text": "Review what McAdory confirmed by day one and which facts drive notifications and family liaison."
+        "text": "The fire rekindles before dawn. Overhaul, fire watch, and re-inspection decisions, and sounding stairs and floors before committing weight."
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "What flashover signs at the stairwell tell you the second floor is about to be cut off?",
-          "What do you do in the next ten seconds when those signs appear, for yourself, your crew, and the occupant above?"
+          "What do soft stairs tell you, and what do you do before the next step?",
+          "What goes in your mayday, in order, using the 3 Ws?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "Who makes the go or no-go call on the second-floor attempt, and who can stop it?",
-          "How do you announce the defensive transition, complete PAR, and communicate the strategy change?",
-          "When and how does the search resume after stabilization, and what has to happen first?",
-          "Which confirmed facts drive notifications and family liaison, and who handles them?"
+          "Who owns mayday confirmation, RIC deployment, PAR, hospital notification, and the decision to keep crews inside after a structural failure?",
+          "What is documented before the next shift?"
         ]
       }
     ],
     "teachingPoints": [
-      "A blocked rescue attempt is a command decision announced plainly.",
-      "Nobody re-enters an unstable flashed-over structure on hope.",
-      "The search resumes on shoring and a fresh risk assessment.",
-      "Accountability and PAR come before the second plan."
+      "Sound stairs and floors as you go; a soft step is a stop sign.",
+      "A mayday is the 3 Ws, said early and plainly; command answers with RIC and a PAR.",
+      "After any structural failure, accountability and a fresh risk assessment come before the next interior push.",
+      "Overhaul plus a fire watch decision closes the job."
     ],
     "relatedSops": [
-      "SOP 600-37 - Tactical Withdrawals / Emergency Retreats",
-      "SOP 600-03 - Safety",
+      "SOP 600-28 - Mayday Operations",
+      "SOP 600-13 - Rapid Intervention Crew (Ric)",
       "SOP 600-11 - Accountability System"
     ]
   }
@@ -275,6 +274,108 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning’s practical and tabletop entries to this array. */
 const DRILL_LIBRARY = [
+{
+    "date": "December 29, 2026",
+    "updatedThrough": "December 29, 2026",
+    "sort": "2026-12-29-2",
+    "type": "Practical",
+    "topic": "Highway scene blocking and struck-by prevention",
+    "title": "Block to Live: Highway Scene Blocking, Apparatus Placement, and Struck-By Prevention",
+    "summary": "Crews set up a protected highway work area with a blocking apparatus, cones, and a spotter, and prove nobody works outside the protected zone, tied to the Chesterfield, Delton, and Utica struck-by incidents of December 25-27, 2026.",
+    "nfpa": [
+        "NFPA 1451",
+        "NFPA 1500",
+        "NFPA 1091"
+    ],
+    "sops": [
+        "SOP 600-35 - Apparatus Placement / Temporary",
+        "SOP 600-03 - Safety",
+        "SOP 600-02 - Response, Placement, And Company Functions"
+    ],
+    "complete": true,
+    "duration": "20-45 minutes",
+    "equipment": [
+        "Engine",
+        "Cones or flares",
+        "High-visibility vests",
+        "Radios",
+        "Stopwatch",
+        "Spotter",
+        "Traffic incident management kit",
+        "Apparatus placement diagram cards"
+    ],
+    "steps": [
+        "Officer briefs the three struck-by incidents and the rule that the apparatus is the shield, never the crew.",
+        "Placement: driver positions the engine at a blocking angle upstream of a simulated crash scene, wheels turned away from the work area.",
+        "Work zone: crew lays a cone taper, posts a spotter facing traffic, and marks the protected work area; nobody steps outside it.",
+        "Command vehicle: officer exits on the non-traffic side, vest on, and moves directly into the protected zone.",
+        "Secondary crash: a simulated second vehicle enters the taper, the spotter calls the warning, the crew moves to the protected side, and command transmits a mayday with the 3 Ws if anyone is struck or unaccounted for, followed by a PAR.",
+        "Reset: crews swap roles and repeat, then complete the apparatus and vest check."
+    ],
+    "safety": "Closed lot or closed road segment only, spotter in a high-visibility vest with a radio and an escape path, no member in a live traffic lane, hard stop on any unplanned vehicle entering the drill area.",
+    "benchmark": "Protected work area fully set inside 5 minutes, zero members outside the protected zone during the secondary crash inject, and the simulated mayday and PAR transmitted inside the time set by the officer."
+},
+{
+    "date": "December 29, 2026",
+    "updatedThrough": "December 29, 2026",
+    "sort": "2026-12-29-1",
+    "type": "Tabletop",
+    "topic": "Firefighter fall and mayday at a condo fire",
+    "title": "Stairs Down: Firefighter Fall and Mayday at a Condo Fire",
+    "summary": "Naugatuck Fire Department (CT), December 27, 2026: kitchen fire in a five-unit condo building with a reported trapped person; stairs collapsed under a firefighter, who fell about 10 feet into the basement, called a mayday, was helped by two firefighters, and was hospitalized with minor injuries; one resident was hospitalized with smoke inhalation, eight residents were displaced, and the fire rekindled before dawn.",
+    "nfpa": [
+        "NFPA 1500",
+        "NFPA 1561",
+        "NFPA 1700"
+    ],
+    "sops": [
+        "SOP 600-28 - Mayday Operations",
+        "SOP 600-13 - Rapid Intervention Crew (Ric)",
+        "SOP 600-11 - Accountability System"
+    ],
+    "complete": true,
+    "duration": "15-20 minutes",
+    "injects": [
+        {
+            "time": "0-5 min",
+            "text": "A firefighter reports the stairs feel soft during the search. Who pulls the crew, who stays, and what is transmitted?"
+        },
+        {
+            "time": "5-10 min",
+            "text": "Stairs collapse, the firefighter falls to the basement and calls a mayday using the 3 Ws (Who you are, What happened / what you need, Where you are); command confirms, deploys the RIC, and starts a PAR."
+        },
+        {
+            "time": "10-15 min",
+            "text": "The firefighter is out with minor injuries and the resident is located. Handle the injured firefighter, the resident, and accountability without losing the fire."
+        },
+        {
+            "time": "15-20 min",
+            "text": "The fire rekindles before dawn. Overhaul, fire watch, and re-inspection decisions, and sounding stairs and floors before committing weight."
+        }
+    ],
+    "questions": [
+        {
+            "group": "Firefighters",
+            "items": [
+                "What do soft stairs tell you, and what do you do before the next step?",
+                "What goes in your mayday, in order, using the 3 Ws?"
+            ]
+        },
+        {
+            "group": "Officers",
+            "items": [
+                "Who owns mayday confirmation, RIC deployment, PAR, hospital notification, and the decision to keep crews inside after a structural failure?",
+                "What is documented before the next shift?"
+            ]
+        }
+    ],
+    "teachingPoints": [
+        "Sound stairs and floors as you go; a soft step is a stop sign.",
+        "A mayday is the 3 Ws, said early and plainly; command answers with RIC and a PAR.",
+        "After any structural failure, accountability and a fresh risk assessment come before the next interior push.",
+        "Overhaul plus a fire watch decision closes the job."
+    ]
+},
 {
     "date": "December 28, 2026",
     "updatedThrough": "December 28, 2026",
@@ -6688,7 +6789,7 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 28, 2026",
+  "updatedThrough": "December 29, 2026",
   "totals": {
     "lodd": {
       "total": 90,
@@ -6696,23 +6797,31 @@ const DASHBOARD_DATA = {
       "note": "LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 28, 2026, most recent December 13, 2026 (East Lyme, CT); this dashboard counts 90, which is USFA 87 plus the December 13 Miami Valley Fire District occupational cancer death not yet USFA-listed plus the December 24 Westminster Fire Department occupational cancer death not yet USFA-listed plus one open backfill audit item."
     },
     "crash": {
-      "total": 83,
-      "sub": "13 FATAL · 29 SERIOUS · 35 MINOR · 6 SEVERITY PENDING"
+      "total": 85,
+      "sub": "13 FATAL · 30 SERIOUS · 36 MINOR · 6 SEVERITY PENDING"
     },
     "rescue": {
-      "total": 123,
-      "sub": "12 FLORIDA · 111 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 122 IF THAT DUPLICATE IS REMOVED"
+      "total": 126,
+      "sub": "12 FLORIDA · 114 NATIONAL · INCLUDES THE DECEMBER 15 PORTLAND DUPLICATE; CORRECT TOTAL IS 125 IF THAT DUPLICATE IS REMOVED"
     },
     "mayday": {
-      "total": 98,
-      "sub": "92 VERIFIED · 6 UNVERIFIED"
+      "total": 100,
+      "sub": "94 VERIFIED · 6 UNVERIFIED"
     },
     "closecall": {
-      "total": 31,
-      "sub": "6 FLORIDA · 25 NATIONAL"
+      "total": 32,
+      "sub": "6 FLORIDA · 26 NATIONAL"
     }
   },
   "incidents": [
+{"category": "rescue", "state": "WV", "sort": "2026-12-28", "month": 12, "department": "Huntington Fire Department (WV)", "date": "December 28, 2026", "outcome": "Firefighters rescued two civilians from a house fire; both were checked at a hospital with no serious injuries, and the chief credited new thermal imaging cameras.", "verification": "verified", "sops": []},
+{"category": "rescue", "state": "PA", "sort": "2026-12-28", "month": 12, "department": "Philadelphia Fire Department (PA)", "date": "December 28, 2026", "outcome": "Firefighters rescued a trapped civilian from a burning three-story rowhome; the civilian was hospitalized, and 12 others escaped on their own.", "verification": "verified", "sops": []},
+{"category": "rescue", "state": "LA", "sort": "2026-12-28", "month": 12, "department": "Baton Rouge Fire Department (LA)", "date": "December 28, 2026", "outcome": "Firefighters rescued two adults from a house fire; one later died and one remains critical, and a third person was found dead inside.", "verification": "verified", "sops": []},
+{"category": "mayday", "state": "CT", "sort": "2026-12-27", "month": 12, "department": "Naugatuck Fire Department (CT)", "date": "December 27, 2026", "outcome": "Stairs collapsed under a firefighter, who fell about 10 feet into a basement, called a mayday, was helped by two firefighters, and was taken to the hospital with minor injuries.", "verification": "verified", "sops": [{"number": "600-28", "title": "Mayday Operations"}, {"number": "600-13", "title": "Rapid Intervention Crew (Ric)"}]},
+{"category": "mayday", "state": "MO", "sort": "2026-12-27", "month": 12, "department": "Southern Platte Fire Protection District and Kansas City Fire Department (MO)", "date": "December 27, 2026", "outcome": "At Weatherby Lake, an evacuation was ordered as the first floor flashed over, a mayday was declared, and a second-floor crew trapped by flames bailed out a window by ground ladder; one firefighter sustained burns.", "verification": "verified", "sops": [{"number": "600-28", "title": "Mayday Operations"}, {"number": "600-13", "title": "Rapid Intervention Crew (Ric)"}]},
+{"category": "closecall", "state": "IN", "sort": "2026-12-27", "month": 12, "department": "Utica Fire and Rescue (IN)", "date": "December 27, 2026", "outcome": "The fire chief was struck by a police vehicle after exiting his command vehicle at a crash scene; significant non-life-threatening injuries, with a full recovery expected and extended time out of service.", "verification": "verified", "sops": [{"number": "600-35", "title": "Apparatus Placement / Temporary"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "crash", "severity": "serious", "state": "VA", "sort": "2026-12-25", "month": 12, "department": "Chesterfield Fire and EMS (VA)", "date": "December 25, 2026", "outcome": "A vehicle struck a parked engine at high speed while crews worked an earlier crash; two civilians were injured, one serious but non-life-threatening, no firefighters were injured, and the engine sustained significant damage and was towed.", "verification": "verified", "sops": [{"number": "600-35", "title": "Apparatus Placement / Temporary"}, {"number": "600-03", "title": "Safety"}]},
+{"category": "crash", "severity": "minor", "state": "WI", "sort": "2026-12-25", "month": 12, "department": "Delton Fire Department (WI)", "date": "December 25, 2026", "outcome": "An engine was struck by a passing vehicle while crews worked another crash on the Interstate; no serious injuries.", "verification": "verified", "sops": [{"number": "600-35", "title": "Apparatus Placement / Temporary"}, {"number": "600-03", "title": "Safety"}]},
 {"category": "rescue", "state": "MD", "sort": "2026-12-27", "month": 12, "department": "Frederick County Fire and Rescue Services, Woodsboro (MD)", "date": "December 27, 2026", "outcome": "Firefighters removed a trapped child with life-threatening burns from a single-story home in Woodsboro; five people were injured in all.", "verification": "verified", "sops": [{"number": "600-03", "title": "Safety"}, {"number": "600-04", "title": "Protective Clothing Requirement And Scba Use"}]},
 {"category": "rescue", "state": "PA", "sort": "2026-12-27", "month": 12, "department": "Bristol Borough fire companies (PA)", "date": "December 27, 2026", "outcome": "Firefighters rescued a resident by ladder from a second-floor window; the resident was transported with burns, and one firefighter was treated for smoke inhalation.", "verification": "verified", "sops": [{"number": "600-02", "title": "Response, Placement, And Company Functions"}, {"number": "600-04", "title": "Protective Clothing Requirement And Scba Use"}]},
 {"category": "rescue", "state": "AL", "sort": "2026-12-27", "month": 12, "department": "McAdory Area Fire District (AL)", "date": "December 27, 2026", "outcome": "Four people were rescued; a flashover blocked a second-floor rescue attempt, and a fifth occupant was found deceased about six hours later after the structure was stabilized.", "verification": "verified", "sops": [{"number": "600-37", "title": "Tactical Withdrawals / Emergency Retreats"}, {"number": "600-03", "title": "Safety"}]},
@@ -14767,34 +14876,52 @@ const DASHBOARD_DATA = {
 },
   "daily": [
   {
-    "tag": "LODD",
-    "department": "Westminster Fire Department (CO)",
-    "date": "December 24, 2026",
-    "outcome": "A firefighter died of occupational cancer; the department and union stated the cancer developed as a result of his work; not yet USFA-listed."
+    "tag": "RESCUE",
+    "department": "Huntington Fire Department (WV)",
+    "date": "December 28, 2026",
+    "outcome": "Firefighters rescued two civilians from a house fire; both were checked at a hospital with no serious injuries, and the chief credited new thermal imaging cameras."
+  },
+  {
+    "tag": "RESCUE",
+    "department": "Philadelphia Fire Department (PA)",
+    "date": "December 28, 2026",
+    "outcome": "Firefighters rescued a trapped civilian from a burning three-story rowhome; the civilian was hospitalized, and 12 others escaped on their own."
+  },
+  {
+    "tag": "RESCUE",
+    "department": "Baton Rouge Fire Department (LA)",
+    "date": "December 28, 2026",
+    "outcome": "Firefighters rescued two adults from a house fire; one later died and one remains critical, and a third person was found dead inside."
   },
   {
     "tag": "CRASH",
-    "department": "Deer Creek Volunteer Fire Protection District (MO)",
+    "department": "Chesterfield Fire and EMS (VA)",
     "date": "December 25, 2026",
-    "outcome": "Engine 1 rolled over on Route FF responding to a house fire; both firefighters suffered moderate injuries, were transported and later released, the driver was reported not wearing a seat belt, and the apparatus was a total loss."
+    "outcome": "A vehicle struck a parked engine at high speed while crews worked an earlier crash; two civilians were injured, one serious but non-life-threatening, no firefighters were injured, and the engine sustained significant damage and was towed."
   },
   {
-    "tag": "RESCUE",
-    "department": "Frederick County Fire and Rescue Services, Woodsboro (MD)",
-    "date": "December 27, 2026",
-    "outcome": "Firefighters removed a trapped child with life-threatening burns from a single-story home in Woodsboro; five people were injured in all."
+    "tag": "CRASH",
+    "department": "Delton Fire Department (WI)",
+    "date": "December 25, 2026",
+    "outcome": "An engine was struck by a passing vehicle while crews worked another crash on the Interstate; no serious injuries."
   },
   {
-    "tag": "RESCUE",
-    "department": "Bristol Borough fire companies (PA)",
+    "tag": "MAYDAY",
+    "department": "Naugatuck Fire Department (CT)",
     "date": "December 27, 2026",
-    "outcome": "Firefighters rescued a resident by ladder from a second-floor window; the resident was transported with burns, and one firefighter was treated for smoke inhalation."
+    "outcome": "Stairs collapsed under a firefighter, who fell about 10 feet into a basement, called a mayday, was helped by two firefighters, and was taken to the hospital with minor injuries."
   },
   {
-    "tag": "RESCUE",
-    "department": "McAdory Area Fire District (AL)",
+    "tag": "MAYDAY",
+    "department": "Southern Platte Fire Protection District and Kansas City Fire Department (MO)",
     "date": "December 27, 2026",
-    "outcome": "Four people were rescued; a flashover blocked a second-floor rescue attempt, and a fifth occupant was found deceased about six hours later after the structure was stabilized."
+    "outcome": "At Weatherby Lake, an evacuation was ordered as the first floor flashed over, a mayday was declared, and a second-floor crew trapped by flames bailed out a window by ground ladder; one firefighter sustained burns."
+  },
+  {
+    "tag": "CLOSE CALL",
+    "department": "Utica Fire and Rescue (IN)",
+    "date": "December 27, 2026",
+    "outcome": "The fire chief was struck by a police vehicle after exiting his command vehicle at a crash scene; significant non-life-threatening injuries, with a full recovery expected and extended time out of service."
   }
 ]
 };
